@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-18T05:31:09+00:00",
+  "checked_at": "2026-12-18T12:55:37+00:00",
   "groups": [
     {
       "parent": "NeurIPS",
       "year": 2026,
       "parser": "neurips",
       "source": "https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/",
-      "checked_at": "2026-12-18T05:31:09+00:00",
+      "checked_at": "2026-12-18T12:55:37+00:00",
       "items": [
         {
           "id": "b7b757ae61a3b088",
@@ -519,15 +519,16 @@
           "url": "https://aiscik.github.io/"
         }
       ],
-      "status": "error",
-      "message": "Official directory structure not recognized"
+      "status": "synced",
+      "added": 0,
+      "removed": 0
     },
     {
       "parent": "ICLR",
       "year": 2026,
       "parser": "iclr",
       "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-      "checked_at": "2026-12-18T05:31:09+00:00",
+      "checked_at": "2026-12-18T12:55:37+00:00",
       "items": [
         {
           "id": "4df40684990fe1f8",
@@ -730,15 +731,16 @@
           "url": "https://ttu-iclr2026.github.io/"
         }
       ],
-      "status": "error",
-      "message": "Official directory structure not recognized"
+      "status": "synced",
+      "added": 0,
+      "removed": 0
     },
     {
       "parent": "ICML",
       "year": 2026,
       "parser": "icml",
       "source": "https://blog.icml.cc/2026/04/06/announcing-the-icml-2026-workshops-and-affinity-workshops/",
-      "checked_at": "2026-12-18T05:31:09+00:00",
+      "checked_at": "2026-12-18T12:55:37+00:00",
       "items": [
         {
           "id": "d18bf895d84e23ea",
@@ -976,15 +978,16 @@
           "url": "https://sites.google.com/view/globalsouthml-icml-26/"
         }
       ],
-      "status": "error",
-      "message": "Official directory structure not recognized"
+      "status": "synced",
+      "added": 0,
+      "removed": 0
     },
     {
       "parent": "CVPR",
       "year": 2026,
       "parser": "cvpr",
       "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-      "checked_at": "2026-12-18T05:31:09+00:00",
+      "checked_at": "2026-12-18T12:55:37+00:00",
       "items": [
         {
           "id": "8e01675adcf951a8",
@@ -1761,7 +1764,7 @@
       "year": 2026,
       "parser": "acl",
       "source": "https://2026.aclweb.org/program/workshops/",
-      "checked_at": "2026-12-18T05:31:09+00:00",
+      "checked_at": "2026-12-18T12:55:37+00:00",
       "items": [
         {
           "id": "ad30712c4ae683c7",
@@ -1898,7 +1901,7 @@
       "year": 2027,
       "parser": "eacl",
       "source": "https://2027.eacl.org/program/workshops/",
-      "checked_at": "2026-12-18T05:31:09+00:00",
+      "checked_at": "2026-12-18T12:55:37+00:00",
       "items": [
         {
           "id": "13807005e01c281b",
