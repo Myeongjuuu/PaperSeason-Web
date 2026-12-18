@@ -818,5 +818,15 @@
     "detected_at": "2026-12-11T09:48:54+00:00",
     "source": "https://embc.embs.org/2028/important-dates/",
     "evidence": "24 – 28 July 2028"
+  },
+  {
+    "conference_id": "acl27",
+    "stage": "rebuttal_end",
+    "from": "2027-02-20",
+    "to": "2027-02-18T23:59:00-12:00",
+    "kind": "advanced",
+    "detected_at": "2026-12-18T05:30:38+00:00",
+    "source": "https://2027.aclweb.org/",
+    "evidence": "Author response period | February 14-18, 2027"
   }
 ]
