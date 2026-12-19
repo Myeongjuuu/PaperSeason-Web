@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T12:22:32+00:00",
+  "checked_at": "2026-12-19T21:25:32+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -39,9 +39,9 @@
     {
       "name": "CVPR",
       "year": 2028,
-      "source": "https://cvpr.thecvf.com/accounts/login?nextp=/Conferences/2028/CallForPapers ",
+      "source": "https://cvpr.thecvf.com/Conferences/2028/Dates",
       "status": "unconfirmed",
-      "message": "Official page does not identify this edition; HTTP Error 404: Not Found"
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "ICCV",
@@ -181,7 +181,7 @@
       "year": 2028,
       "source": "https://miccai.org/2026/11/24/miccai-2028-auckland-new-zealand/",
       "status": "unconfirmed",
-      "message": "HTTP Error 404: Not Found"
+      "message": "Official page does not identify this edition"
     },
     {
       "name": "ISBI",
