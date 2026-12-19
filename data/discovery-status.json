@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T05:22:10+00:00",
+  "checked_at": "2026-12-19T12:22:32+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -39,9 +39,9 @@
     {
       "name": "CVPR",
       "year": 2028,
-      "source": "https://cvpr.thecvf.com/Conferences/2028/Dates",
+      "source": "https://cvpr.thecvf.com/accounts/login?nextp=/Conferences/2028/CallForPapers ",
       "status": "unconfirmed",
-      "message": "HTTP Error 404: Not Found"
+      "message": "Official page does not identify this edition; HTTP Error 404: Not Found"
     },
     {
       "name": "ICCV",
