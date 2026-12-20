@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T12:28:58+00:00",
+  "checked_at": "2026-12-20T21:42:26+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -181,21 +181,21 @@
       "year": 2028,
       "source": "https://miccai.org/2026/11/24/miccai-2028-auckland-new-zealand/",
       "status": "unconfirmed",
-      "message": "Official page does not identify this edition"
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "ISBI",
       "year": 2028,
       "source": "https://biomedicalimaging.org/2028/",
       "status": "unconfirmed",
-      "message": "The read operation timed out"
+      "message": "Official page does not identify this edition"
     },
     {
       "name": "BHI",
       "year": 2027,
       "source": "https://bhi.embs.org/2027/",
       "status": "unconfirmed",
-      "message": "The read operation timed out"
+      "message": "Official page does not identify this edition"
     },
     {
       "name": "BCI Meeting",
