@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:37:47+00:00",
+  "checked_at": "2026-12-22T00:43:52+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -125,7 +125,7 @@
       "year": 2028,
       "source": "https://humanbrainmapping.org/ohbm-2028/",
       "status": "unconfirmed",
-      "message": "<urlopen error timed out>"
+      "message": "Official page does not identify this edition"
     },
     {
       "name": "CNS*",
