@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T14:13:18+00:00",
+  "checked_at": "2026-12-22T23:13:51+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -181,7 +181,7 @@
       "year": 2028,
       "source": "https://miccai.org/2026/11/24/miccai-2028-auckland-new-zealand/",
       "status": "unconfirmed",
-      "message": "Official page does not identify this edition"
+      "message": "HTTP Error 404: Not Found"
     },
     {
       "name": "ISBI",
