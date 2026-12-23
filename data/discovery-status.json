@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T07:57:21+00:00",
+  "checked_at": "2026-12-23T13:56:55+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -188,14 +188,14 @@
       "year": 2028,
       "source": "https://biomedicalimaging.org/2028/",
       "status": "unconfirmed",
-      "message": "The read operation timed out"
+      "message": "Official page does not identify this edition"
     },
     {
       "name": "BHI",
       "year": 2027,
       "source": "https://bhi.embs.org/2027/",
       "status": "unconfirmed",
-      "message": "The read operation timed out"
+      "message": "Official page does not identify this edition"
     },
     {
       "name": "BCI Meeting",
