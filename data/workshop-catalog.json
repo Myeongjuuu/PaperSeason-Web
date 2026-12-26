@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T05:54:50+00:00",
+ "checked_at": "2026-12-26T06:25:28+00:00",
  "groups": [
   {
    "items": [],
@@ -11,7 +11,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -50,7 +50,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -519,7 +519,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -539,7 +538,8 @@
        }
       ],
       "source": "https://pragyaai.github.io/anthrologos/"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "b6dd08d16a547436",
@@ -1200,7 +1200,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -1233,7 +1232,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "c4879ab686240391",
@@ -2149,7 +2149,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -2169,7 +2168,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "195cb2a8f3c49c1c",
@@ -2870,7 +2870,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -2890,7 +2889,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "d132c74194f91d5a",
@@ -2957,9 +2957,9 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "status": "synced",
-   "added": 47,
+   "added": 0,
    "removed": 0,
    "guidance": []
   },
@@ -2973,7 +2973,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2996,7 +2996,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3270,9 +3270,9 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "status": "synced",
-   "added": 25,
+   "added": 0,
    "removed": 0,
    "guidance": [
     {
@@ -3290,7 +3290,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -3466,7 +3466,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "links": [
        {
@@ -3477,7 +3476,8 @@
        }
       ],
       "source": "https://africanlp.github.io/2027/home"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "9aaff617b972cac9",
@@ -3792,7 +3792,6 @@
      ],
      "site_status": "unclear",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -3831,7 +3830,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "5bb3c38846166517",
@@ -7542,7 +7542,7 @@
    "year": 2026,
    "parser": "iclr",
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "items": [
     {
      "id": "4df40684990fe1f8",
@@ -7818,7 +7818,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -7850,7 +7849,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "82dd0685aa8201c8",
@@ -7960,7 +7960,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -7977,7 +7976,8 @@
       "source": "https://lifelongagent.github.io/",
       "template": "https://www.overleaf.com/latex/templates/colm-2026-template/wbwzrwczsqvg",
       "review": "double"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "87cd66023afb7e1d",
@@ -8166,7 +8166,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -8193,7 +8192,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "43fe66ba80eb08fc",
@@ -11059,7 +11059,7 @@
    "year": 2026,
    "parser": "cvpr",
    "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "items": [
     {
      "id": "8e01675adcf951a8",
@@ -11241,11 +11241,11 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "template": "https://arxiv.org/abs/2605.18039",
       "source": "https://ai-for-content-creation.github.io"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "47ec84240d9cb46a",
@@ -11264,11 +11264,11 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "review": "double",
       "source": "https://ai4va-cvpr.github.io/"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "714a0b76de7298b3",
@@ -11440,7 +11440,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -11460,7 +11459,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "b438b8fd77881ad2",
@@ -11664,7 +11664,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -11684,7 +11683,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "d4f1c0b496403183",
@@ -11768,7 +11768,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -11788,7 +11787,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "7ebf07f03e004c41",
@@ -11871,7 +11871,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -11895,7 +11894,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "76bbe3af594198fd",
@@ -11965,7 +11965,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -11986,7 +11985,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "218acb9f42e44ce6",
@@ -12007,7 +12007,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "links": [
        {
@@ -12018,7 +12017,8 @@
        }
       ],
       "source": "https://cvpr-nas.gitlab.io/workshop/website/index"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "14c0bde338e3b149",
@@ -12047,7 +12047,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "template": "https://github.com/cvpr-org/author-kit/archive/refs/tags/CVPR2026-v1(latex).zip",
       "review": "double",
@@ -12060,7 +12059,8 @@
        }
       ],
       "source": "https://genai4sl.github.io/"
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "baca88b5cdc114a8",
@@ -12080,7 +12080,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -12092,7 +12091,8 @@
       "source": "https://vizwiz.org/workshops/2026-vizwiz-grand-challenge-workshop/",
       "template": "https://github.com/cvpr-org/author-kit/releases",
       "review": "single"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "17a35697131cde52",
@@ -12161,7 +12161,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -12180,7 +12179,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "477af3b31e7462c7",
@@ -12543,7 +12543,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -12576,7 +12575,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "93aaf7fc2a65a361",
@@ -12735,7 +12735,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -12765,7 +12764,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "4a47e8e272a4e274",
@@ -12775,7 +12775,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -12802,7 +12801,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "64a4a0565fcd4439",
@@ -12873,7 +12873,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -12897,7 +12896,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "7837b4f56cd6341d",
@@ -13354,7 +13354,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -13373,7 +13372,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "fe0d9ed9e0c2fa73",
@@ -13514,7 +13514,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -13532,7 +13531,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "e112d2af89b6d164",
@@ -13542,7 +13542,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -13558,7 +13557,8 @@
       ],
       "source": "https://physhuman.github.io/",
       "review": "double"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "291d9e7b863bc4c9",
@@ -13577,7 +13577,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -13608,7 +13607,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "e2168cce77923aba",
@@ -13716,7 +13716,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -13746,7 +13745,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "08f3e3a4b8840003",
@@ -13803,7 +13803,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "links": [
        {
@@ -13814,7 +13813,8 @@
        }
       ],
       "source": "https://sense-of-space.github.io/"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "86805ced0b8b3772",
@@ -14386,7 +14386,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -14407,7 +14406,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "5110916e5f2ca87d",
@@ -14524,7 +14524,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "links": [
        {
@@ -14535,7 +14534,8 @@
        }
       ],
       "source": "https://vision-workshop-26.github.io/cvpr-2026/"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "c7c05feb1df0d9bc",
@@ -14555,7 +14555,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "review": "double",
       "links": [
@@ -14567,7 +14566,8 @@
        }
       ],
       "source": "https://urvis-workshop.github.io/"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "431b2569cc34843a",
@@ -14577,7 +14577,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -14597,7 +14596,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "c8726449078a4840",
@@ -14714,7 +14714,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "template": "https://www.overleaf.com/latex/templates/cvpr-2026-submission-template/rdtrwgypxxzb",
       "review": "double",
@@ -14727,7 +14726,8 @@
        }
       ],
       "source": "https://sites.google.com/view/how-cvpr-workshop/2026-workshop/call-for-papers"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "ff2c17594b5ccb98",
@@ -14756,7 +14756,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -14787,7 +14786,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "53ddaf503956017b",
@@ -15079,7 +15079,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -15100,7 +15099,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "b958190c490a2b11",
@@ -15110,7 +15110,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "links": [
        {
@@ -15121,7 +15120,8 @@
        }
       ],
       "source": "https://alumni.media.mit.edu/~ayush/CCD/"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "e69d846dbf92da8b",
@@ -15476,7 +15476,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -15503,7 +15502,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "56555d15805924e1",
@@ -16056,7 +16056,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -16075,7 +16074,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "b1b87b82fb214073",
@@ -16420,7 +16420,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -16444,7 +16443,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "4a44d0e2671dbe03",
@@ -16471,7 +16471,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "links": [
        {
@@ -16482,7 +16481,8 @@
        }
       ],
       "source": "https://sites.google.com/view/aims2026"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "a511b7a3b8d6f9af",
@@ -16571,7 +16571,6 @@
      ],
      "site_status": "published",
      "site_checked": "2026-12-26",
-     "missing": "conflict",
      "submission": {
       "items": [
        {
@@ -16586,7 +16585,8 @@
        }
       ],
       "source": "https://opensun3d.github.io/"
-     }
+     },
+     "missing": "conflict"
     },
     {
      "id": "6f702e5cfa7cee0f",
@@ -19236,7 +19236,7 @@
    "year": 2026,
    "parser": "acl",
    "source": "https://2026.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "items": [
     {
      "id": "ad30712c4ae683c7",
@@ -19560,7 +19560,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -19586,7 +19585,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "e22e4dffae42ca7f",
@@ -19684,7 +19684,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -19709,7 +19708,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "b7ce62648907005d",
@@ -20078,7 +20078,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -20116,7 +20115,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "024fa453255f16bb",
@@ -20865,7 +20865,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "links": [
        {
@@ -20882,7 +20881,8 @@
        }
       ],
       "source": "https://noisy-text.github.io/2026"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "e187fa7966830fe0",
@@ -20915,8 +20915,9 @@
        "original": "2026-09-10 · 시각 미공개"
       }
      ],
-     "site_status": "published",
-     "site_checked": "2026-12-26"
+     "site_status": "retained",
+     "site_checked": "2026-12-26",
+     "site_message": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
      "id": "69057368752b6724",
@@ -21227,7 +21228,6 @@
      ],
      "site_status": "partial",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -21259,7 +21259,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "d25e227810b73967",
@@ -21788,7 +21789,6 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-26",
-     "missing": "not_stated",
      "submission": {
       "items": [
        {
@@ -21812,7 +21812,8 @@
       ],
       "source": "https://www.thewoah.org/cfp.html",
       "template": "https://github.com/acl-org/acl-style-files"
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "947931153b29485c",
@@ -21903,9 +21904,9 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2026.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-26T05:54:50+00:00",
+   "checked_at": "2026-12-26T06:25:28+00:00",
    "status": "synced",
-   "added": 28,
+   "added": 0,
    "removed": 0,
    "guidance": []
   }
@@ -21984,8 +21985,7 @@
   {
    "parent": "ECCV",
    "year": 2026,
-   "source": "https://eccv.ecva.net/Conferences/2026/Workshops",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "ECCV",
@@ -22021,7 +22021,7 @@
    "parent": "NAACL",
    "year": 2026,
    "status": "waiting",
-   "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+   "message": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "parent": "NAACL",
