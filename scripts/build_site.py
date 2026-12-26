@@ -5,7 +5,7 @@ import re
 import shutil
 
 ROOT=Path(__file__).resolve().parents[1]
-ASSETS=['styles.css','time-format.js','schedule-ui.js','i18n.js','conferences.js','app.js','personal.js','catalog.js','catalog-ui.js']
+ASSETS=['styles.css','time-format.js','schedule-ui.js','i18n.js','conferences.js','app.js','personal.js','catalog.js','workshop-venues.js','submission-ui.js','catalog-ui.js']
 
 def build(root=ROOT,destination=None):
     destination=destination or root/'_site';destination.mkdir(parents=True,exist_ok=True)

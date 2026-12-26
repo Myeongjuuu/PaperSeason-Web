@@ -39,7 +39,10 @@ jobs:
           node --check app.js
           node --check personal.js
           node --check i18n.js
-          node --test scripts/test_personal.cjs scripts/test_time_format.cjs scripts/test_schedule_ui.cjs
+          node --check workshop-venues.js
+          node --check submission-ui.js
+          node --check catalog-ui.js
+          node --test scripts/test_personal.cjs scripts/test_time_format.cjs scripts/test_schedule_ui.cjs scripts/test_workshop_venues.cjs scripts/test_submission_ui.cjs
       - name: Record verified data and source health
         run: |
           git config user.name "github-actions[bot]"

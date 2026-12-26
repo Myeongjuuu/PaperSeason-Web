@@ -18,7 +18,8 @@ Find research conferences, compare official deadlines, and keep track of the ven
 - Published dates, clock times and timezones come first. Korean also shows the corresponding KST date and time.
 - A date without a published clock stays date-only. If only a month is published, the month is shown without an invented day.
 - Submission journeys follow each venue’s published process. Dates awaiting an announcement are distinguished from links to official notices.
-- Conferences and workshops have separate pages. Sources and deadline changes are available alongside the schedule.
+- Conferences and workshops have separate pages. Sources and deadline changes are available alongside the schedule. Workshop lists and deadlines are read anew from their official sites each year; before a list is announced, the parent conference’s common dates are shown.
+- Selecting a milestone that is still open shows what to submit, page limits, the submission site and the paper template. Where no link is confirmed, it leads to the official instructions.
 
 ## Saved venues
 

@@ -24,7 +24,7 @@ function frame(){
 function drawPicker(){
  const list=root.querySelector('#venue-picker-list');if(!list)return;
  const focus=document.activeElement?.dataset.personalStar;
- const matches=venues.filter(c=>(pickerField==='all'||c.field===pickerField)&&(!pickerQuery||`${c.name} ${c.fullName||''} ${c.year} ${field(c)} ${(c.tags||[]).join(' ')}`.toLowerCase().includes(pickerQuery)));
+ const matches=venues.filter(c=>(pickerField==='all'||c.field===pickerField)&&(!pickerQuery||`${c.name} ${c.fullName||''} ${c.parent||''} ${c.year} ${field(c)} ${(c.tags||[]).join(' ')}`.toLowerCase().includes(pickerQuery)));
  const groups=new Map();for(const c of matches){if(!groups.has(c.name))groups.set(c.name,[]);groups.get(c.name).push(c);}
  list.innerHTML=[...groups].sort(([a],[b])=>a.localeCompare(b)).map(([name,editions])=>{const c=editions[0];return `<div class="picker-venue"><div><strong>${esc(name)}</strong><small><i style="background:${esc(window.PAPER_FIELDS[c.field]?.[2]||'#788796')}"></i>${esc(field(c))}${workshops?' · '+esc(c.parent):''}</small></div><div class="picker-editions">${editions.sort((a,b)=>b.year-a.year).map(c=>`<button type="button" data-personal-star="${esc(c.id)}" aria-pressed="${saved.includes(c.id)}" aria-label="${esc(c.name+' '+c.year+' '+(saved.includes(c.id)?bi('관심 해제','Remove saved venue'):bi('관심 추가','Save venue')))}">${c.year}<span aria-hidden="true">${saved.includes(c.id)?'✓':'＋'}</span></button>`).join('')}</div></div>`;}).join('')||`<div class="picker-no-results">${bi('검색 결과가 없습니다. 이름이나 분야를 바꿔보세요.','No matching venues. Try another name or field.')}</div>`;
  root.querySelector('#venue-picker-count').textContent=bi(`${saved.length}개 선택됨`,`${saved.length} selected`);

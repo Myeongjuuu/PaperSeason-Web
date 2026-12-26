@@ -84,7 +84,7 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 
 `lifecycle.discover`가 등록된 학회의 최신 등록 회차 이후의 다음 해(현재 기준 최대 2년 뒤)를 확인합니다. 공식 페이지에 연결된 새 회차 링크, 등록 출처의 연도별 URL 패턴, 연도 없는 공식 홈페이지를 조사합니다. 응답이 성공했다는 이유만으로 추가하지 않고 페이지 제목/주요 제목 또는 환영 배너에서 학회명과 새 연도를 확인해야 합니다. 다른 연도로 리다이렉트되거나 확인되지 않은 회차는 추가하지 않습니다.
 
-새 회차는 별도 ID로 추가하며 이전 회차의 날짜·개최지·개인 관심 설정을 복사하지 않습니다. 발견 기록과 미확인 이유는 `data/discovery-status.json`에 남기고 UI에 마지막 확인 상태를 표시합니다. 기존 회차를 보존합니다. 새로운 도메인이 기존 공식 페이지에 연결되지 않았다면 수동 출처 등록이 필요합니다. 워크숍은 기존 등록된 개별 CFP 수집 및 공식 디렉터리 갱신 범위를 유지합니다.
+새 회차는 별도 ID로 추가하며 이전 회차의 날짜·개최지·개인 관심 설정을 복사하지 않습니다. 발견 기록과 미확인 이유는 `data/discovery-status.json`에 남기고 UI에 마지막 확인 상태를 표시합니다. 기존 회차를 보존합니다. 새로운 도메인이 기존 공식 페이지에 연결되지 않았다면 수동 출처 등록이 필요합니다. 워크숍의 새 회차는 아래 ‘매년 바뀌는 워크숍 자동 수집’이 담당합니다.
 
 ### 날짜 변경
 
@@ -117,9 +117,36 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 
 NeurIPS 공식 채택 목록: https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/
 
-2026년 등록 출처를 대상으로 하며, 새 워크숍이나 다음 연도 출처를 자동 생성하지 않습니다. 루트 사이트가 2027년으로 바뀌면 2026년 날짜를 덮어쓰지 않고 수집 확인 상태를 남깁니다. 취소선이 옛 날짜를 뜻하는 경우와 종료된 마감 전체를 취소선으로 표시하는 경우를 출처별로 구분합니다. AI4Mat 개최일은 불확정 CFP 문구 대신 확정 일정 페이지에서 읽습니다.
+위 5곳은 전용 규칙(`workshop_adapters.py`)으로 2026년 회차만 읽습니다. 루트 사이트가 2027년으로 바뀌면 2026년 날짜를 덮어쓰지 않고 수집 확인 상태를 남깁니다. 그 밖의 모든 워크숍과 다음 회차는 아래 자동 수집이 담당합니다.
 
-날짜/워크숍 테스트 22개와 개인 기록 테스트 5개를 배포 때 실행합니다.
+### 매년 바뀌는 워크숍 자동 수집
+
+`scripts/sync_catalog.py`가 6시간마다 네 단계를 실행합니다. 워크숍별 등록은 필요하지 않습니다.
+
+1. **목록 발견** — 올해와 내년의 공식 채택 목록을 찾습니다. NeurIPS·ICLR·ICML은 공식 블로그 검색에서 해당 연도의 발표 글을, 나머지는 연도별 공식 주소를 확인합니다. 페이지가 학회명과 연도를 밝히지 않거나, 새 주소에 지난해 목록이 그대로 있으면 등록하지 않습니다. 새 학회는 `FAMILIES`에 한 줄로 추가합니다.
+2. **공통 일정** — 목록 발표 전에는 학회의 Dates 페이지에서 워크숍 권장 제출일, 채택 통보 기한, 개최일을 읽어 `guidance`에 저장합니다. 개별 워크숍 마감으로 복사하지 않으며 화면에 ‘공통’으로 표시합니다.
+3. **개별 날짜** — 각 워크숍 사이트와 같은 사이트의 CFP 페이지(최대 2개)를 `scripts/workshop_dates.py`의 공통 규칙으로 읽습니다.
+4. **병합** — 바뀐 날짜는 `previous`와 `change_kind`로 남기고, 접속 실패나 단계 소실 시 마지막 확인값을 유지합니다. 끝난 회차는 다시 수집하지 않습니다.
+
+날짜는 틀리게 보여주는 것보다 비워 두는 쪽을 택합니다. 다음은 수록하지 않습니다: 연도가 없는 날짜, 회차 범위를 벗어난 날짜(지난해 내용이 남은 사이트), 챌린지·공유 과제·데모·제안서 마감, 같은 이름으로 서로 다른 날짜가 적힌 경우, 결과 발표가 제출 마감보다 빠른 경우, 미확정(TBD) 개최일. JavaScript로만 그려지는 사이트와 이미지 속 날짜도 읽지 못합니다. 이때 화면에는 ‘마감일 확인 필요’와 공식 링크가 표시됩니다.
+
+마감일이 없는 워크숍은 이유를 `missing`에 기록합니다: `no_site`(사이트 공개 전), `not_stated`(마감일을 찾지 못함), `conflict`(날짜가 서로 다름), `unreadable`(자동으로 읽을 수 없는 페이지), `unreachable`(접속 실패). 화면은 이유별로 한 번만 설명합니다. 연도가 없는 날짜는 페이지 제목이 해당 회차를 명시하고 개최일 기준으로 가능한 연도가 하나뿐일 때만 연도를 채웁니다.
+
+### 제출 링크와 제출물
+
+`scripts/submission.py`가 워크숍 사이트와 본 학회의 공식 페이지에서 제출 시스템 링크, 제출물 종류별 분량, 익명 심사 방식, 논문 양식을 읽어 `submission`에 저장합니다. 본 학회는 아직 남은 제출 단계가 있을 때만 `sync_dates.py`가 수집합니다.
+
+- 링크는 `SYSTEMS`에 등록한 제출 시스템(OpenReview, CMT, Softconf, EasyChair, HotCRP, EDAS, PaperCept, 제출용 Google Forms)만 인정합니다. 주소에 다른 연도나 다른 학회가 적혀 있으면 버리고, 심사자 모집·공유 과제 링크는 제외합니다. 새 시스템은 `SYSTEMS`에 한 줄을 추가합니다.
+- 같은 종류의 분량이 서로 다르게 적혀 있으면 표시하지 않습니다. 최종본에만 허용되는 추가 쪽수는 제출 분량으로 쓰지 않습니다.
+- 확인된 제출 링크가 없으면 화면은 공식 안내 페이지로 연결합니다. 제출할 단계가 남지 않은 항목에는 제출 안내를 표시하지 않습니다. 화면 규칙은 `submission-ui.js`에 있습니다.
+
+### 워크숍 화면
+
+화면은 제출할 수 있는 워크숍만 펼쳐 보여주고 나머지는 접어 둡니다. 긴 제목은 `workshop-venues.js`의 `brief`가 주최 측 약칭이나 핵심 주제로 줄이며, 전체 제목은 둘째 줄에 표시합니다.
+
+워크숍 분야는 제목의 단어로 정하고, 해당 단어가 없으면 상위 학회의 분야를 사용합니다. 탐색용 분류이며 공식 분류가 아닙니다. 지난 회차의 마감 분포는 참고 문구로만 보여주고 일정으로 만들지 않습니다.
+
+`catalog.js`는 생성 파일입니다. 수집 없이 다시 만들려면 `python scripts/sync_catalog.py --render`를 실행합니다. 원문 근거(`evidence`)와 수집 상태는 `data/workshop-catalog.json`에 있습니다.
 
 ## 소스 수정
 
@@ -165,7 +192,7 @@ ECCV는 2026년 기록이며 ‘지난 일정 포함’으로 볼 수 있습니�
 
 ## Official workshop directories
 
-`sync_catalog.py` refreshes accepted workshop names and links from NeurIPS, ICLR, ICML, CVPR, ACL 2026 and EACL 2027. These directories are distinct from the five workshops whose own CFP deadlines have dedicated adapters. No date or user progress is inherited by name similarity. Catalog identity includes parent conference, edition, official URL and title; all displayed items link to official directories or their listed workshop sites. A failed refresh retains the previous list and marks its status. Next-edition source URLs need validation before being added.
+`sync_catalog.py` discovers each edition's accepted-workshop list and reads the deadlines published on every workshop's own site; see “매년 바뀌는 워크숍 자동 수집” above. No date or user progress is inherited by name similarity. Catalog identity includes parent conference, edition, official URL and title. A failed refresh retains the previous list and dates and marks its status. `workshop-venues.js` turns dated workshops into board, calendar and saved-venue entries on `workshops.html` only.
 
 The optional personal paper tracker is collapsed by default. Saving a venue immediately builds an edition-specific preparation sequence from verified milestones, with paper/decision/camera-ready dates emphasized. Preparation hints are general guidance; they are not venue-specific mandatory rules.
 

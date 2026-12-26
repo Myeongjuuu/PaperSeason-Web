@@ -471,6 +471,28 @@
       "source": "https://icml.cc/Conferences/2027/CallForPapers",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 6
+    },
+    "submission": {
+      "items": [
+        {
+          "type": "paper",
+          "max": 8,
+          "refs": "excluded",
+          "evidence": "Papers must be prepared and submitted as a single file: 8 pages for the main paper, with unlimited pages for references, the impact statement, and appendices"
+        }
+      ],
+      "source": "https://icml.cc/Conferences/2027/CallForPapers",
+      "template": "https://icml.cc/media/icml-2027/styles/icml2027.zip",
+      "review": "double",
+      "links": [
+        {
+          "system": "OpenReview",
+          "kind": "submit",
+          "url": "https://openreview.net/group?id=ICML.cc/2027/Conference",
+          "dated": true
+        }
+      ],
+      "guide": "https://icml.cc/Conferences/2027/CallForPapers"
     }
   },
   {
@@ -1702,6 +1724,18 @@
       "source": "https://2027.aclweb.org/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 15
+    },
+    "submission": {
+      "links": [
+        {
+          "system": "OpenReview",
+          "kind": "submit",
+          "url": "https://openreview.net/group?id=aclweb.org/ACL/ARR",
+          "dated": false
+        }
+      ],
+      "source": "https://aclrollingreview.org/dates",
+      "guide": "https://aclrollingreview.org/cfp"
     }
   },
   {
@@ -2932,6 +2966,19 @@
       "source": "https://2027.ijcai.org/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 6
+    },
+    "submission": {
+      "items": [
+        {
+          "type": "paper",
+          "max": 9,
+          "refs": "included",
+          "evidence": "Page limit : Papers must be no longer than 9 pages in total: 7 pages for the body of the paper (including all figures/tables), plus up to 2 additional pages with references; the op"
+        }
+      ],
+      "source": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+      "review": "double",
+      "guide": "https://2027.ijcai.org/ijcai-2027-submission-process/"
     }
   },
   {
@@ -3590,6 +3637,30 @@
       "source": "https://www.ccneuro.org/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 6
+    },
+    "submission": {
+      "items": [
+        {
+          "type": "full",
+          "max": 8,
+          "evidence": "The deadline for 8-page Abstracts is February 1 and the deadline for 8-page Full Papers is February 4."
+        },
+        {
+          "type": "extended",
+          "max": 2,
+          "evidence": "CCN 2027 will, once again, offer two submission tracks: 2-page Extended Abstracts (“2-pagers”) and 8-page Full Conference Papers (“8-pagers”)"
+        }
+      ],
+      "source": "https://www.ccneuro.org/call-for-papers/",
+      "links": [
+        {
+          "system": "OpenReview",
+          "kind": "submit",
+          "url": "https://openreview.net/group?id=ccneuro.org/CCN",
+          "dated": false
+        }
+      ],
+      "guide": "https://www.ccneuro.org/call-for-papers/"
     }
   },
   {
@@ -3960,6 +4031,24 @@
       "source": "https://interspeech2027.org/calls/call_for_papers/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 7
+    },
+    "submission": {
+      "review": "double",
+      "items": [
+        {
+          "type": "regular",
+          "max": 6,
+          "evidence": "✓ The paper should not exceed 6 pages (regular papers) or 10 pages (long papers)."
+        },
+        {
+          "type": "full",
+          "max": 10,
+          "evidence": "✓ The paper should not exceed 6 pages (regular papers) or 10 pages (long papers)."
+        }
+      ],
+      "source": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+      "template": "https://www.overleaf.com/latex/templates/interspeech-paper-kit/svqkgcpdbxfg",
+      "guide": "https://interspeech2027.org/for_authors/submit-a-paper/"
     }
   },
   {
@@ -4701,6 +4790,20 @@
       "source": "https://miccai.org/2026/11/24/miccai-2027-auckland-new-zealand/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 10
+    },
+    "submission": {
+      "template": "https://conferences.miccai.org/2027/files/downloads/MICCAI2027_Submission_Template_LaTex.zip",
+      "review": "double",
+      "links": [
+        {
+          "system": "Microsoft CMT",
+          "kind": "submit",
+          "url": "https://cmt3.research.microsoft.com/MICCAI2027/Submission/Index",
+          "dated": true
+        }
+      ],
+      "source": "https://conferences.miccai.org/2027/en/IMPORTANT-DATES-FOR-THE-REVIEW-PROCESS-AND-INSTRUCTION-FILES.html",
+      "guide": "https://conferences.miccai.org/2027/en/PAPER-SUBMISSION-GUIDELINES.html"
     }
   },
   {
@@ -4839,6 +4942,18 @@
       "source": "https://embc.embs.org/2027/important-dates/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 4
+    },
+    "submission": {
+      "template": "https://www.ieee.org/conferences/publishing/templates",
+      "items": [
+        {
+          "type": "abstract",
+          "max": 1,
+          "evidence": "Article Type : EMBC 2027 accepts original technical papers and 1-page abstracts only; review articles are not accepted."
+        }
+      ],
+      "source": "https://embc.embs.org/2027/author-guidelines/",
+      "guide": "https://embc.embs.org/2027/papers/"
     }
   },
   {
@@ -4997,6 +5112,19 @@
       "source": "https://biomedicalimaging.org/2027/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 5
+    },
+    "submission": {
+      "review": "single",
+      "links": [
+        {
+          "system": "EDAS",
+          "kind": "submit",
+          "url": "https://edas.info/N35634",
+          "dated": false
+        }
+      ],
+      "source": "https://biomedicalimaging.org/2027/",
+      "guide": "https://biomedicalimaging.org/2027/papers/"
     }
   },
   {
@@ -5977,6 +6105,11 @@
       "source": "https://bcisociety.org/bci-meeting/",
       "checked_at": "2026-12-26T06:03:31+00:00",
       "dates_published": 7
+    },
+    "submission": {
+      "template": "https://bcisociety.org/wp-content/uploads/2026/10/Abstract_Template_2027BCIMeeting-1.docx",
+      "source": "https://bcisociety.org/bci-meeting/abstract-submission/",
+      "guide": "https://bcisociety.org/bci-meeting/abstract-submission/"
     }
   },
   {
