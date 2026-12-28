@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T22:23:25+00:00",
+  "checked_at": "2026-12-28T06:49:19+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -209,7 +209,7 @@
       "year": 2028,
       "source": "https://brain.korea.ac.kr/bci2028/importantdate.php",
       "status": "unconfirmed",
-      "message": "<urlopen error timed out>"
+      "message": "HTTP Error 404: Not Found"
     }
   ]
 }
