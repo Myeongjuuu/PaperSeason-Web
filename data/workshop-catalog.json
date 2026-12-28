@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T06:50:07+00:00",
+ "checked_at": "2026-12-28T22:36:00+00:00",
  "groups": [
   {
    "items": [],
@@ -11,7 +11,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -50,7 +50,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -1418,26 +1418,17 @@
        "end": "2027-02-22"
       }
      ],
-     "site_status": "published",
+     "site_status": "partial",
      "site_checked": "2026-12-28",
      "submission": {
       "items": [
        {
         "type": "full",
-        "max": 9,
-        "refs": "included",
-        "evidence": "Full-length papers (min of 5 pages, up to overall 9 pages including references in AAAI format )"
+        "max": 7,
+        "evidence": "We accept only full-length papers (min of 5 pages, up to overall 7 pages in the AAAI27 format)."
        }
       ],
-      "source": "http://aics.site/AICS2027/cfp.html",
-      "links": [
-       {
-        "system": "OpenReview",
-        "kind": "submit",
-        "url": "https://openreview.net/group?id=AAAI.org/2027/Workshop/AICS",
-        "dated": true
-       }
-      ]
+      "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/list/#AICS"
      }
     },
     {
@@ -2966,7 +2957,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2982,7 +2973,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3005,7 +2996,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3279,7 +3270,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3299,7 +3290,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -7551,7 +7542,7 @@
    "year": 2026,
    "parser": "iclr",
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "items": [
     {
      "id": "4df40684990fe1f8",
@@ -9622,7 +9613,7 @@
      }
     }
    ],
-   "status": "synced",
+   "status": "error",
    "added": 0,
    "removed": 0,
    "meeting": {},
@@ -11069,7 +11060,7 @@
    "year": 2026,
    "parser": "cvpr",
    "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "items": [
     {
      "id": "8e01675adcf951a8",
@@ -14556,7 +14547,27 @@
      "dates": [],
      "site_status": "not_found",
      "site_checked": "2026-12-28",
-     "missing": "not_stated"
+     "missing": "not_stated",
+     "submission": {
+      "items": [
+       {
+        "type": "paper",
+        "max": 8,
+        "refs": "excluded",
+        "evidence": "Papers must follow the CVPR 2026 formatting guidelines and be limited to 8 pages (excluding references)"
+       }
+      ],
+      "source": "https://macvi.org/workshop/cvpr/participate",
+      "review": "double",
+      "links": [
+       {
+        "system": "OpenReview",
+        "kind": "submit",
+        "url": "https://openreview.net/group?id=thecvf.com/CVPR/2026/Workshop/MaCVi",
+        "dated": true
+       }
+      ]
+     }
     },
     {
      "id": "c8726449078a4840",
@@ -15067,7 +15078,7 @@
      "url": "https://alumni.media.mit.edu/~ayush/CCD/",
      "field": "CV",
      "dates": [],
-     "site_status": "error",
+     "site_status": "not_found",
      "site_checked": "2026-12-28",
      "submission": {
       "links": [
@@ -15080,8 +15091,7 @@
       ],
       "source": "https://alumni.media.mit.edu/~ayush/CCD/"
      },
-     "missing": "unreachable",
-     "site_message": "<urlopen error timed out>"
+     "missing": "not_stated"
     },
     {
      "id": "e69d846dbf92da8b",
@@ -19196,7 +19206,7 @@
    "year": 2026,
    "parser": "acl",
    "source": "https://2026.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "items": [
     {
      "id": "ad30712c4ae683c7",
@@ -19892,10 +19902,37 @@
      "url": "https://turing.iimas.unam.mx/americasnlp/2026_workshop.html",
      "field": "NLP",
      "dates": [],
-     "site_status": "error",
+     "site_status": "not_found",
      "site_checked": "2026-12-28",
-     "missing": "unreachable",
-     "site_message": "<urlopen error timed out>"
+     "missing": "not_stated",
+     "submission": {
+      "items": [
+       {
+        "type": "full",
+        "max": 8,
+        "evidence": "Long papers (8 pages) and short papers (4 pages) on substantial, original, and unpublished research"
+       },
+       {
+        "type": "short",
+        "max": 4,
+        "evidence": "Long papers (8 pages) and short papers (4 pages) on substantial, original, and unpublished research"
+       },
+       {
+        "type": "extended",
+        "max": 2,
+        "evidence": "Non-archival extended abstracts (2 pages), technical reports (8 pages), and work which has been presented at other venues (in the format of the original publication)."
+       }
+      ],
+      "source": "https://turing.iimas.unam.mx/americasnlp/2026_workshop.html",
+      "links": [
+       {
+        "system": "Softconf",
+        "kind": "submit",
+        "url": "https://softconf.com/acl2026/americasnlp",
+        "dated": true
+       }
+      ]
+     }
     },
     {
      "id": "f4c3aad9ff27bd5d",
@@ -21863,7 +21900,7 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2026.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-28T06:50:07+00:00",
+   "checked_at": "2026-12-28T22:36:00+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -21880,19 +21917,20 @@
    "parent": "NeurIPS",
    "year": 2027,
    "status": "waiting",
-   "message": "Accepted-workshop announcement not published yet"
+   "message": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "parent": "ICLR",
    "year": 2026,
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "status": "listed"
+   "status": "error",
+   "message": "Official list has no workshops yet"
   },
   {
    "parent": "ICLR",
    "year": 2027,
    "status": "waiting",
-   "message": "Accepted-workshop announcement not published yet"
+   "message": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "parent": "ICML",
@@ -21903,7 +21941,7 @@
    "parent": "ICML",
    "year": 2027,
    "status": "waiting",
-   "message": "Accepted-workshop announcement not published yet"
+   "message": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "parent": "AAAI",
