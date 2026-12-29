@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T22:36:00+00:00",
+ "checked_at": "2026-12-29T07:19:12+00:00",
  "groups": [
   {
    "items": [],
@@ -11,7 +11,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -50,7 +50,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -122,7 +122,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -176,7 +176,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -232,7 +232,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -294,7 +294,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -349,7 +349,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -404,7 +404,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -472,7 +472,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "items": [
@@ -518,7 +518,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -582,7 +582,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -643,7 +643,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -710,7 +710,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -778,7 +778,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -848,7 +848,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -907,7 +907,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -971,7 +971,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1041,7 +1041,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1101,7 +1101,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1162,7 +1162,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1202,7 +1202,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1271,7 +1271,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1350,7 +1350,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1418,17 +1418,26 @@
        "end": "2027-02-22"
       }
      ],
-     "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_status": "published",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
         "type": "full",
-        "max": 7,
-        "evidence": "We accept only full-length papers (min of 5 pages, up to overall 7 pages in the AAAI27 format)."
+        "max": 9,
+        "refs": "included",
+        "evidence": "Full-length papers (min of 5 pages, up to overall 9 pages including references in AAAI format )"
        }
       ],
-      "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/list/#AICS"
+      "source": "http://aics.site/AICS2027/cfp.html",
+      "links": [
+       {
+        "system": "OpenReview",
+        "kind": "submit",
+        "url": "https://openreview.net/group?id=AAAI.org/2027/Workshop/AICS",
+        "dated": true
+       }
+      ]
      }
     },
     {
@@ -1464,7 +1473,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1534,7 +1543,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "items": [
@@ -1605,7 +1614,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1670,7 +1679,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1757,7 +1766,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1805,7 +1814,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1874,7 +1883,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1937,7 +1946,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -1998,7 +2007,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2056,7 +2065,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2111,7 +2120,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2142,7 +2151,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2206,7 +2215,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2260,7 +2269,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://aaai.org/authorkit27/",
       "review": "single",
@@ -2316,7 +2325,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2383,7 +2392,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2452,7 +2461,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2509,7 +2518,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2569,7 +2578,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2647,7 +2656,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2708,7 +2717,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2774,7 +2783,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2829,7 +2838,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2869,7 +2878,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2925,7 +2934,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -2957,7 +2966,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2973,7 +2982,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2996,7 +3005,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3018,7 +3027,7 @@
      "field": "Speech",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3028,7 +3037,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3038,7 +3047,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3048,7 +3057,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3058,7 +3067,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3068,7 +3077,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3078,7 +3087,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3088,7 +3097,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3098,7 +3107,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3108,7 +3117,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3118,7 +3127,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3128,7 +3137,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3138,7 +3147,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3148,7 +3157,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3158,7 +3167,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3168,7 +3177,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3178,7 +3187,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3188,7 +3197,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3198,7 +3207,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3208,7 +3217,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3218,7 +3227,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3228,7 +3237,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3238,7 +3247,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3248,7 +3257,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -3258,7 +3267,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     }
    ],
@@ -3270,7 +3279,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3290,7 +3299,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -3340,7 +3349,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3409,7 +3418,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3465,7 +3474,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -3511,7 +3520,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3591,7 +3600,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28"
+     "site_checked": "2026-12-29"
     },
     {
      "id": "64f05891a418df6e",
@@ -3617,7 +3626,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3676,7 +3685,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3709,7 +3718,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -3744,7 +3753,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3791,7 +3800,7 @@
       }
      ],
      "site_status": "unclear",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3873,7 +3882,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -3945,7 +3954,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -4021,7 +4030,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -4103,7 +4112,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -7542,7 +7551,7 @@
    "year": 2026,
    "parser": "iclr",
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "items": [
     {
      "id": "4df40684990fe1f8",
@@ -7576,7 +7585,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -7605,7 +7614,7 @@
      "field": "ML",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -7615,7 +7624,7 @@
      "field": "ML",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -7650,7 +7659,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -7704,7 +7713,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://iclr26-mal-gai.github.io/iclr2026-malgai.zip",
       "review": "double",
@@ -7751,7 +7760,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -7787,7 +7796,7 @@
      "field": "ML",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -7797,7 +7806,7 @@
      "field": "ML",
      "dates": [],
      "site_status": "error",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreachable",
      "site_message": "HTTP Error 404: Not Found"
     },
@@ -7817,7 +7826,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -7876,7 +7885,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -7914,7 +7923,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -7959,7 +7968,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8019,7 +8028,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8089,7 +8098,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8136,7 +8145,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8165,7 +8174,7 @@
      "field": "ML",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8235,7 +8244,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8297,7 +8306,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8359,7 +8368,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8418,7 +8427,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8481,7 +8490,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -8526,7 +8535,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8590,7 +8599,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8641,7 +8650,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8699,7 +8708,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8773,7 +8782,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8847,7 +8856,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28"
+     "site_checked": "2026-12-29"
     },
     {
      "id": "5bb06e847041a42b",
@@ -8881,7 +8890,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -8937,7 +8946,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9005,7 +9014,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9056,7 +9065,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9102,7 +9111,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9149,7 +9158,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -9203,7 +9212,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9271,7 +9280,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9340,7 +9349,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9399,7 +9408,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9462,7 +9471,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9532,7 +9541,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9578,7 +9587,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -9613,7 +9622,7 @@
      }
     }
    ],
-   "status": "error",
+   "status": "synced",
    "added": 0,
    "removed": 0,
    "meeting": {},
@@ -11060,7 +11069,7 @@
    "year": 2026,
    "parser": "cvpr",
    "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "items": [
     {
      "id": "8e01675adcf951a8",
@@ -11094,7 +11103,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -11139,7 +11148,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11201,7 +11210,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11230,7 +11239,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "error",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreachable",
      "site_message": "HTTP Error 404: Not Found"
     },
@@ -11241,7 +11250,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://arxiv.org/abs/2605.18039",
       "source": "https://ai-for-content-creation.github.io"
@@ -11264,7 +11273,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "source": "https://ai4va-cvpr.github.io/"
@@ -11303,7 +11312,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11332,7 +11341,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -11359,7 +11368,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28"
+     "site_checked": "2026-12-29"
     },
     {
      "id": "a0bee8bda1195efb",
@@ -11368,7 +11377,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -11403,7 +11412,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11440,7 +11449,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11470,7 +11479,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -11505,7 +11514,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://www.siggraph.org/preparing-your-content/author-instructions/",
       "review": "single",
@@ -11528,7 +11537,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11567,7 +11576,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11620,7 +11629,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11664,7 +11673,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11703,7 +11712,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -11738,7 +11747,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11768,7 +11777,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11823,7 +11832,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11852,7 +11861,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -11871,7 +11880,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11930,7 +11939,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11965,7 +11974,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -11996,7 +12005,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "error",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreachable",
      "site_message": "HTTP Error 404: Not Found"
     },
@@ -12007,7 +12016,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -12028,7 +12037,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -12047,7 +12056,7 @@
       }
      ],
      "site_status": "retained",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -12057,7 +12066,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -12067,7 +12076,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12106,7 +12115,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12138,7 +12147,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -12148,7 +12157,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12218,7 +12227,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12260,7 +12269,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12293,7 +12302,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -12328,7 +12337,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12380,7 +12389,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12410,7 +12419,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -12420,7 +12429,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -12430,7 +12439,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "error",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreachable",
      "site_message": "HTTP Error 404: Not Found"
     },
@@ -12441,7 +12450,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -12484,7 +12493,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12530,7 +12539,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12598,7 +12607,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12636,7 +12645,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -12671,7 +12680,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12703,7 +12712,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -12722,7 +12731,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12762,7 +12771,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12832,7 +12841,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12860,7 +12869,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12919,7 +12928,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -12980,7 +12989,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13026,7 +13035,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13080,7 +13089,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -13126,7 +13135,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13180,7 +13189,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13242,7 +13251,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13277,7 +13286,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -13312,7 +13321,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13341,7 +13350,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13395,7 +13404,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13457,7 +13466,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -13501,7 +13510,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13529,7 +13538,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13564,7 +13573,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13630,7 +13639,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13683,7 +13692,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13703,7 +13712,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13760,7 +13769,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13790,7 +13799,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -13836,7 +13845,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13864,7 +13873,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -13874,7 +13883,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -13893,7 +13902,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -13936,7 +13945,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -13991,7 +14000,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14052,7 +14061,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14080,7 +14089,7 @@
      "field": "BiomedicalImaging",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -14115,7 +14124,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14144,7 +14153,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -14179,7 +14188,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28"
+     "site_checked": "2026-12-29"
     },
     {
      "id": "405c681b1fcfa0fc",
@@ -14221,7 +14230,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -14274,7 +14283,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14345,7 +14354,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14373,7 +14382,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14437,7 +14446,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://www.grss-ieee.org/wp-content/uploads/2026/01/author-kit-CVPR2026-EarthVision-latex.zip",
       "review": "double",
@@ -14484,7 +14493,7 @@
       }
      ],
      "site_status": "retained",
-     "site_checked": "2026-12-28"
+     "site_checked": "2026-12-29"
     },
     {
      "id": "67983fff3cdf012a",
@@ -14493,7 +14502,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -14514,7 +14523,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -14524,7 +14533,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -14546,8 +14555,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
-     "missing": "not_stated",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14567,7 +14575,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "c8726449078a4840",
@@ -14609,7 +14618,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -14654,7 +14663,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -14683,7 +14692,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://www.overleaf.com/latex/templates/cvpr-2026-submission-template/rdtrwgypxxzb",
       "review": "double",
@@ -14706,7 +14715,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -14725,7 +14734,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14799,7 +14808,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -14845,7 +14854,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -14891,7 +14900,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14944,7 +14953,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -14996,7 +15005,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -15048,7 +15057,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15079,7 +15088,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -15100,7 +15109,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -15143,7 +15152,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15230,7 +15239,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15285,7 +15294,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15310,7 +15319,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -15320,7 +15329,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -15355,7 +15364,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -15392,7 +15401,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15445,7 +15454,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15507,7 +15516,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15539,7 +15548,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -15549,7 +15558,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -15592,7 +15601,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15622,7 +15631,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -15649,7 +15658,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15707,7 +15716,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15753,7 +15762,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -15791,7 +15800,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15833,7 +15842,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15884,7 +15893,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -15940,7 +15949,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "review": "double",
       "links": [
@@ -15970,7 +15979,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -15990,7 +15999,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -16025,7 +16034,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16071,7 +16080,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16124,7 +16133,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16151,7 +16160,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -16161,7 +16170,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -16171,7 +16180,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -16181,7 +16190,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -16216,7 +16225,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16269,7 +16278,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16307,7 +16316,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "error",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreachable",
      "site_message": "HTTP Error 404: Not Found"
     },
@@ -16351,7 +16360,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16379,7 +16388,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -16389,7 +16398,7 @@
      "field": "CV",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16440,7 +16449,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -16494,7 +16503,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16540,7 +16549,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16565,7 +16574,7 @@
      "field": "Robotics",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -16616,7 +16625,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16677,7 +16686,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16719,7 +16728,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines",
       "links": [
@@ -16749,7 +16758,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -16784,7 +16793,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -16839,7 +16848,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19206,7 +19215,7 @@
    "year": 2026,
    "parser": "acl",
    "source": "https://2026.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "items": [
     {
      "id": "ad30712c4ae683c7",
@@ -19215,7 +19224,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -19274,7 +19283,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19342,7 +19351,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19411,7 +19420,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19489,7 +19498,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19529,7 +19538,7 @@
      "field": "Speech",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19565,7 +19574,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -19608,7 +19617,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19653,7 +19662,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19721,7 +19730,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19788,7 +19797,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19816,7 +19825,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "error",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreachable",
      "site_message": "HTTP Error 404: Not Found"
     },
@@ -19860,7 +19869,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19893,7 +19902,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -19903,8 +19912,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
-     "missing": "not_stated",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -19932,7 +19940,8 @@
         "dated": true
        }
       ]
-     }
+     },
+     "missing": "not_stated"
     },
     {
      "id": "f4c3aad9ff27bd5d",
@@ -19966,7 +19975,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -20019,7 +20028,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20054,7 +20063,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -20064,7 +20073,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -20074,7 +20083,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20147,7 +20156,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -20173,7 +20182,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -20183,7 +20192,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "no_site"
     },
     {
@@ -20226,7 +20235,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20292,7 +20301,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20347,7 +20356,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -20390,7 +20399,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20424,7 +20433,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "not_stated"
     },
     {
@@ -20467,7 +20476,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20541,7 +20550,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20621,7 +20630,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20682,7 +20691,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20748,7 +20757,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20820,7 +20829,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -20861,7 +20870,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -20913,7 +20922,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28"
+     "site_checked": "2026-12-29"
     },
     {
      "id": "69057368752b6724",
@@ -20955,7 +20964,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "template": "https://www.overleaf.com/read/crtcwgxzjskr",
       "links": [
@@ -21007,7 +21016,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21075,7 +21084,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21120,7 +21129,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "links": [
        {
@@ -21146,7 +21155,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -21173,7 +21182,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21223,7 +21232,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21306,7 +21315,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21382,7 +21391,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21443,7 +21452,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21509,7 +21518,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21592,7 +21601,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21659,7 +21668,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21738,7 +21747,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21774,7 +21783,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "missing": "unreadable"
     },
     {
@@ -21784,7 +21793,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21859,7 +21868,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-28",
+     "site_checked": "2026-12-29",
      "submission": {
       "items": [
        {
@@ -21900,7 +21909,7 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2026.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-28T22:36:00+00:00",
+   "checked_at": "2026-12-29T07:19:12+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -21917,20 +21926,19 @@
    "parent": "NeurIPS",
    "year": 2027,
    "status": "waiting",
-   "message": "Expecting value: line 1 column 1 (char 0)"
+   "message": "Accepted-workshop announcement not published yet"
   },
   {
    "parent": "ICLR",
    "year": 2026,
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "status": "error",
-   "message": "Official list has no workshops yet"
+   "status": "listed"
   },
   {
    "parent": "ICLR",
    "year": 2027,
    "status": "waiting",
-   "message": "Expecting value: line 1 column 1 (char 0)"
+   "message": "Accepted-workshop announcement not published yet"
   },
   {
    "parent": "ICML",
@@ -21941,7 +21949,7 @@
    "parent": "ICML",
    "year": 2027,
    "status": "waiting",
-   "message": "Expecting value: line 1 column 1 (char 0)"
+   "message": "Accepted-workshop announcement not published yet"
   },
   {
    "parent": "AAAI",
