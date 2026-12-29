@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T07:19:12+00:00",
+ "checked_at": "2026-12-29T20:04:32+00:00",
  "groups": [
   {
    "items": [],
@@ -11,7 +11,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -50,7 +50,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2966,7 +2966,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2982,7 +2982,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3005,7 +3005,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Workshops",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3279,7 +3279,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3299,7 +3299,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -7551,7 +7551,7 @@
    "year": 2026,
    "parser": "iclr",
    "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "items": [
     {
      "id": "4df40684990fe1f8",
@@ -11069,7 +11069,7 @@
    "year": 2026,
    "parser": "cvpr",
    "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "items": [
     {
      "id": "8e01675adcf951a8",
@@ -14601,20 +14601,20 @@
        "original": "2026-03-20 23:59 AoE"
       },
       {
-       "stage": "notification",
-       "label": "Rolling Submissions and Notifications (Accept as Poster or Reject) Until",
-       "source": "https://xai4cv-workshop.github.io/xai4cv2026/",
-       "evidence": "Rolling Submissions and Notifications (Accept as Poster or Reject): Until April 7, 2026 (Anywhere on Earth)",
-       "on": "2026-04-07",
-       "original": "2026-04-07 · 시각 미공개"
-      },
-      {
        "stage": "camera",
        "label": "Camera Ready Deadline",
        "source": "https://xai4cv-workshop.github.io/xai4cv2026/",
        "evidence": "Camera Ready Deadline: April 7, 2026 (Anywhere on Earth)",
        "at": "2026-04-07T23:59:00-12:00",
        "original": "2026-04-07 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Rolling Submissions and Notifications (Accept as Poster or Reject) Until",
+       "source": "https://xai4cv-workshop.github.io/xai4cv2026/",
+       "evidence": "Rolling Submissions and Notifications (Accept as Poster or Reject): Until April 7, 2026 (Anywhere on Earth)",
+       "on": "2026-04-07",
+       "original": "2026-04-07 · 시각 미공개"
       }
      ],
      "site_status": "published",
@@ -16548,24 +16548,9 @@
        "original": "2026-08-15 · 시각 미공개"
       }
      ],
-     "site_status": "published",
+     "site_status": "retained",
      "site_checked": "2026-12-29",
-     "submission": {
-      "items": [
-       {
-        "type": "full",
-        "max": 14,
-        "evidence": "14-page full papers for inclusion in the ECCV workshop proceedings "
-       },
-       {
-        "type": "extended",
-        "max": 7,
-        "evidence": "7-page extended abstracts or 14-page full papers that will not be included in the proceedings"
-       }
-      ],
-      "source": "https://opensun3d.github.io/"
-     },
-     "missing": "conflict"
+     "missing": "not_stated"
     },
     {
      "id": "6f702e5cfa7cee0f",
@@ -19215,7 +19200,7 @@
    "year": 2026,
    "parser": "acl",
    "source": "https://2026.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "items": [
     {
      "id": "ad30712c4ae683c7",
@@ -20947,20 +20932,20 @@
        "original": "2026-09-06 · 시각 미공개"
       },
       {
-       "stage": "notification",
-       "label": "Notification",
-       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
-       "evidence": "Notification: September 27, 2026",
-       "on": "2026-09-27",
-       "original": "2026-09-27 · 시각 미공개"
-      },
-      {
        "stage": "camera",
        "label": "Camera-ready deadline",
        "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
        "evidence": "Camera-ready deadline | September 27, 2026",
        "at": "2026-09-27T23:59:00-12:00",
        "original": "2026-09-27 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification",
+       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+       "evidence": "Notification: September 27, 2026",
+       "on": "2026-09-27",
+       "original": "2026-09-27 · 시각 미공개"
       }
      ],
      "site_status": "published",
@@ -21909,7 +21894,7 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2026.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-29T07:19:12+00:00",
+   "checked_at": "2026-12-29T20:04:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
