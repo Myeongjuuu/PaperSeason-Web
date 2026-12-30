@@ -2,7 +2,7 @@
 
 **English** | [한국어](README.ko.md)
 
-[Open Paper Season](https://openprojectarchive.github.io/PaperSeason/?lang=en) · [Explore workshops](https://openprojectarchive.github.io/PaperSeason/workshops.html?lang=en)
+[Open Paper Season](https://openprojectarchive.github.io/PaperSeason-Web/?lang=en) · [Explore workshops](https://openprojectarchive.github.io/PaperSeason-Web/workshops.html?lang=en)
 
 Find research conferences, compare official deadlines, and keep track of the venues you are preparing for.
 

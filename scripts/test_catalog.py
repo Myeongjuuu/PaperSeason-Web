@@ -57,3 +57,82 @@ class NextEdition(unittest.TestCase):
   self.assertEqual((item['dates'][0]['on'],item['site_status']),('2026-12-28','published'));self.assertNotIn('evidence',json.dumps(browser_copy(first)))
   pages.clear();second=refresh(first,venues,get,'2026-12-27T00:00:00+00:00')
   self.assertEqual(second['groups'][0]['items'][0]['dates'],item['dates']);self.assertEqual(second['groups'][0]['status'],'error')
+
+
+import workshop_lists as lists
+from sync_catalog import confirms_edition,find_list,matched
+from workshop_dates import extract as read_dates
+class EveryVenueIsTracked(unittest.TestCase):
+ def test_every_registered_conference_has_a_workshop_source(self):
+  from pathlib import Path
+  venues=json.loads((Path(__file__).resolve().parents[1]/'data/conferences.json').read_text(encoding='utf-8'))
+  self.assertEqual({v['name'] for v in venues if v.get('kind')!='workshop'}-{f['parent'] for f in FAMILIES},set())
+ def test_table_uses_the_workshop_name_and_its_own_site(self):
+  html='<table><tr><th>Code</th><th>Name</th></tr><tr><td>WS01</td><td>Robust Generative AI Systems</td><td><a href="https://w.org/">https://w.org/</a></td><td>1 day</td></tr><tr><td>Tutorial</td><td><a href="https://t.org/">A tutorial on something</a></td></tr><tr><td><a href="https://m.org/">MIA</a></td><td><a href="https://m.org/">Medical Imaging Agents</a></td><td><a href="/cdn-cgi/l/email">A Person Name</a></td></tr></table>'
+  self.assertEqual(lists.table(html,'https://list.org/'),[('Robust Generative AI Systems','https://w.org/'),('Medical Imaging Agents','https://m.org/')])
+ def test_sections_need_a_workshop_page_and_skip_page_headings(self):
+  body='<h2>Causality for Decisions</h2><p><a href="https://maps.app.goo.gl/x">Venue</a><a href="https://uni.edu/">Institute</a> <a href="https://c.org/">https://c.org/</a></p><h2>Stay in touch</h2><a href="https://s.org">x</a>'
+  self.assertEqual(lists.sections('<h1>Workshops</h1>'+body,'https://list.org/',2,True),[('Causality for Decisions','https://c.org/')])
+  self.assertEqual(lists.sections('<h1>Welcome</h1>'+body,'https://list.org/',2,True),[])
+ def test_numbered_list_joins_site_and_shared_day(self):
+  html='<h1>Satellite Workshops 2027</h1><p>All satellite workshops will take place on May 17, 2027.</p><a href="#workshop-1">Workshop 1: Voice Agents</a><p><b>Workshop 1</b>: <a href="https://v.org/">Voice Agents</a><br>Paper Submission Deadline: November 25, 2026</p>'
+  self.assertEqual(lists.numbered(html,'https://i.org/s/'),[('Voice Agents','https://v.org/')])
+  days,blocks,numbers=lists.numbered_details(html,2027,'https://i.org/s/')
+  self.assertEqual((days['1']['date'],numbers),('2027-05-17',{'https://v.org/':'1'}));self.assertIn('November 25',blocks['1'])
+ def test_calls_and_other_editions_are_not_lists(self):
+  self.assertTrue(lists.is_call('<h1>Call for Workshops</h1>'))
+  icra=next(f for f in FAMILIES if f['parent']=='ICRA')
+  self.assertFalse(confirms_edition('<title>Workshops - IEEE ICRA 2027</title><h2>ICRA 2025 Workshops and Tutorials</h2>',icra,2027))
+  self.assertTrue(confirms_edition('<title>Workshops - IEEE ICRA 2027</title>',icra,2027))
+ def test_list_is_found_through_the_home_page_when_its_address_moves(self):
+  pages={'https://2027.ijcai.org/':'<a href="/call-for-workshops/">Workshops</a><a href="/program/ws/">Accepted Workshops</a>','https://2027.ijcai.org/program/ws/':'<h1>IJCAI 2027 Workshops</h1><table><tr><td>W1</td><td>Planning in the Wild</td><td><a href="https://p.org">https://p.org</a></td></tr></table>'}
+  def get(url):
+   if url not in pages:raise OSError('404')
+   return pages[url].encode(),'text/html'
+  self.assertEqual(find_list(next(f for f in FAMILIES if f['parent']=='IJCAI'),2027,get)[0],'https://2027.ijcai.org/program/ws/')
+class PastEditions(unittest.TestCase):
+ def test_an_unregistered_edition_is_over_once_the_next_is_registered(self):
+  from sync_catalog import mark_over
+  groups=[{'parent':'COSYNE','year':2026,'items':[1]},{'parent':'COSYNE','year':2027,'items':[1]},{'parent':'UAI','year':2027,'items':[1]}]
+  mark_over(groups,{('COSYNE',2027):{}});self.assertEqual([bool(g.get('over')) for g in groups],[True,False,False])
+class StableIdentity(unittest.TestCase):
+ SOURCE='https://list.org/'
+ def test_a_new_address_or_a_retitled_workshop_keeps_its_id(self):
+  old=[{'id':'a','title':'Workshop on Speech','url':self.SOURCE},{'id':'b','title':'Vision Workshop','url':'https://v.org/'},{'id':'c','title':'Old Name','url':'https://n.org'}]
+  new=[{'id':'1','title':'Workshop on Speech','url':'https://speech.org/'},{'id':'b','title':'Vision Workshop','url':'https://v.org/'},{'id':'3','title':'Entirely Different Title','url':'http://www.n.org/'},{'id':'4','title':'Something New','url':'https://x.org/'}]
+  self.assertEqual([i['id'] for i in matched(old,new,self.SOURCE)],['a','b','c','4'])
+ def test_an_ambiguous_match_stays_separate(self):
+  old=[{'id':'a','title':'First','url':'https://same.org/'},{'id':'b','title':'Second','url':'https://same.org/'}]
+  self.assertEqual(matched(old,[{'id':'1','title':'Renamed','url':'https://same.org/'}],self.SOURCE)[0]['id'],'1')
+ def test_star_and_history_survive_the_first_site_link(self):
+  names=[f'Workshop on Topic {w}' for w in ('Alpha','Bravo','Gamma')];page=lambda link:'<title>Workshops - ACL 2027</title><table>'+''.join(f'<tr><td>{link(n)}</td><td>1 day</td></tr>' for n in names)+'</table>'
+  pages={'https://2027.aclweb.org/program/workshops/':page(str)}
+  def get(url):
+   if url not in pages:raise OSError('404')
+   return pages[url].encode(),'text/html'
+  venues=[{'name':'ACL','year':2027,'milestones':{'conference':{'date':'2027-08-20','end':'2027-08-25'}}}]
+  first=refresh({'groups':[]},venues,get,'2026-12-26T00:00:00+00:00')
+  pages['https://2027.aclweb.org/program/workshops/']=page(lambda n:f'<a href="https://{n[-5:].lower()}.org/">{n}</a>')
+  second=refresh(first,venues,get,'2027-01-14T00:00:00+00:00');pick=lambda d:next(g for g in d['groups'] if g['parent']=='ACL' and g['year']==2027)['items']
+  self.assertEqual([i['id'] for i in pick(first)],[i['id'] for i in pick(second)]);self.assertEqual(pick(second)[0]['url'],'https://alpha.org/')
+ def test_a_truncated_list_does_not_remove_workshops(self):
+  page=lambda n:'<title>Workshops - EACL 2027</title>'+''.join(f'<h3><a href="https://w{i}.org/">Workshop number {i}</a></h3>' for i in range(n));size=[8]
+  def get(url):
+   if url!='https://2027.eacl.org/program/workshops/':raise OSError('404')
+   return page(size[0]).encode(),'text/html'
+  first=refresh({'groups':[]},[],get,'2026-12-26T00:00:00+00:00');size[0]=2;second=refresh(first,[],get,'2026-12-27T00:00:00+00:00')
+  self.assertEqual((len(second['groups'][0]['items']),second['groups'][0]['status']),(8,'error'))
+ def test_an_address_without_a_year_does_not_mix_editions(self):
+  year=[2026];page=lambda:f'<title>CoRL {year[0]} - Workshops</title><h3>Accepted Workshops</h3><ul><li><a href="https://a{year[0]}.org/">Robot workshop of {year[0]}</a></li></ul>'
+  def get(url):
+   if url!='https://www.corl.org/program/workshops':raise OSError('404')
+   return page().encode(),'text/html'
+  first=refresh({'groups':[]},[],get,'2026-08-01T00:00:00+00:00');year[0]=2027;second=refresh(first,[],get,'2026-12-20T00:00:00+00:00')
+  self.assertEqual({g['year']:g['items'][0]['title'] for g in second['groups']},{2026:'Robot workshop of 2026',2027:'Robot workshop of 2027'})
+class AcceptedVersions(unittest.TestCase):
+ MEETING={'date':'2027-05-16','end':'2027-05-21'}
+ def test_a_final_paper_after_decisions_is_the_camera_ready(self):
+  html='<h1>Workshop 2027</h1><ul><li>Workshop paper submission deadline: December 2, 2026</li><li>Acceptance notification: December 16, 2026</li><li>Final paper submission: 6 January 2027</li></ul>'
+  self.assertEqual([(r['stage'],r['on']) for r in read_dates(html,'https://w.org/',2027,self.MEETING)],[('paper','2026-12-02'),('notification','2026-12-16'),('camera','2027-01-06')])
+ def test_a_pending_milestone_does_not_take_a_neighbours_date(self):
+  self.assertEqual(read_dates('<table><tr><td>TBD Author notification Test phase opens: 26 Feb 2027</td></tr></table>','https://w.org/',2027,self.MEETING),[])

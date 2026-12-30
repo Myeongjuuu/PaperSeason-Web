@@ -41,7 +41,7 @@ STAGES = [
                          r'(?:deadlines?|due)\b.{0,40}(?:papers?|submissions?|submit|manuscripts?|contributions?)|'
                          r'^(?:papers? |full |long |workshop )*(?:submissions?|submission date|papers? submissions?|deadline)$|submit by', re.I),
      re.compile(_AUTHOR_EXCLUDE, re.I)),
-    ('conference', re.compile(r'^(?:the )?(?:(?:main|in.?person|half.?day|full.?day|one.?day|neurips|icml|iclr|cvpr|eccv|iccv|acl|eacl|naacl|emnlp|aaai)\s+)*'
+    ('conference', re.compile(r'^(?:the )?(?:(?:main|in.?person|half.?day|full.?day|one.?day|neurips|icml|iclr|cvpr|eccv|iccv|acl|eacl|naacl|emnlp|aaai|colm|aistats|uai|ijcai|icra|iros|corl|icassp|interspeech|miccai|isbi|embc|bhi|ccn|cosyne)\s+)*'
                               r'workshops?(?:\s+(?:dates?|days?|event|takes place|held|will (?:be held|take place))){0,2}(?:\s+(?:on|at|in|@).{0,25})?$|'
                               r'^(?:dates? of (?:the )?workshops?|event dates?)$|workshop (?:will be held|will take place|is scheduled|takes place)', re.I),
      re.compile(r'proposal|application|submission|paper|deadline|registration|series|previous|past', re.I)),
@@ -314,6 +314,8 @@ def extract(html, url, year, meeting=None, notes=None):
     if sum(map(len, page.lines)) < 400: notes.add('unreadable')
     for label, first, last, text in _pairs(page.lines, (opens, closes) if meeting and meeting.get('date') else None):
         if first is None: continue
+        # 'TBD Author notification Test phase opens: 26 Feb' dates the other milestone of the row.
+        if re.match(r'\W*TB[ADC]\b', label, re.I): continue
         stage = stage_of(label)
         # 'In the week of 9-14 March (TBD)' is an intention, not a workshop day.
         if stage == 'conference' and ((last - first).days > 3 or re.search(r'\bTB[ADC]\b|to be (?:confirmed|announced|determined)|tentative|in the week', text, re.I)): continue
@@ -322,6 +324,10 @@ def extract(html, url, year, meeting=None, notes=None):
             at = page.lines.index(text) if text in page.lines else 0
             if not re.search(r'important dates|key dates|submissions? open|call for papers', ' '.join(page.lines[max(0, at - 3):at]), re.I): continue
         rows.append((stage, label, first, last, text))
+    # After the decisions, or beside an earlier deadline, a 'final paper' is the accepted version.
+    final = lambda r: r[0] == 'paper' and re.search(r'\bfinal (?:papers?|manuscripts?|submissions? of accepted)\b', r[1], re.I)
+    before = min((r[2] for r in rows if r[0] == 'notification' or r[0] == 'paper' and not final(r)), default=None)
+    rows = [('camera', *r[1:]) if final(r) and before and r[2] > before else r for r in rows]
     for stage in ORDER:
         ranks = [rank_of(r[1], r[4]) for r in rows if r[0] == stage]
         if ranks: rows = [r for r in rows if r[0] != stage or rank_of(r[1], r[4]) == min(ranks) < 3]

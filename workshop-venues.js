@@ -6,7 +6,7 @@
  // Sites are compared by host, plus the page name on shared hosts such as Google Sites.
  function siteKey(url){try{const u=new URL(url),p=u.pathname.split('/').filter(Boolean),h=u.hostname.replace(/^www\./,'');return h==='sites.google.com'?[h,...p.slice(0,2)].join('/'):h;}catch{return '';}}
  // Workshop titles are whole sentences; organisers' own acronym or lead phrase is what people recognise.
- const CONF='NeurIPS|ICLR|ICML|AAAI|CVPR|ICCV|ECCV|ACL|EACL|NAACL|EMNLP',NTH='\\d+(?:st|nd|rd|th)|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth';
+ const CONF='NeurIPS|ICLR|ICML|AAAI|CVPR|ICCV|ECCV|ACL|EACL|NAACL|EMNLP|COLM|AISTATS|UAI|IJCAI|ICRA|IROS|CoRL|ICASSP|INTERSPEECH|Interspeech|MICCAI|ISBI|EMBC|BHI|COSYNE|CCN',NTH='\\d+(?:st|nd|rd|th)|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth';
  const HEAD=new RegExp(`^(?:the\\s+)?(?:(?:${NTH})\\s+)?(?:(?:annual|international|joint|multidisciplinary|${CONF})\\s+)*`,'i');
  function brief(title,year){
   const yy=String(year).slice(2),tail=new RegExp(`(?:\\s*[-–:@,]?\\s*(?:at\\s+)?(?:(?:${CONF})[- ]?)?(?:${year}|[’'‘]${yy})|\\s*(?:at\\s+)?(?:${CONF})-${yy}|-${yy})$`);
@@ -58,7 +58,7 @@
   const at=q=>days[Math.round((days.length-1)*q)];return {year:g.year,count:days.length,from:at(.1),middle:at(.5),to:at(.9)};
  }
  /** Over once the meeting has ended, or every collected date of the edition has passed. */
- function finished(g,now=new Date()){const today=now.toISOString().slice(0,10);if(g.status==='waiting')return false;const ends=[...(g.guidance||[]),...g.items.flatMap(i=>i.dates||[])].filter(r=>r.stage==='conference').map(r=>r.end||r.date).sort();return ends.length?ends[ends.length-1]<today:g.year<now.getUTCFullYear();}
+ function finished(g,now=new Date()){const today=now.toISOString().slice(0,10);if(g.status==='waiting')return false;if(g.over)return true;const ends=[...(g.guidance||[]),...g.items.flatMap(i=>i.dates||[])].filter(r=>r.stage==='conference').map(r=>r.end||r.date).sort();return ends.length?ends[ends.length-1]<today:g.meeting?.end?g.meeting.end<today:g.year<now.getUTCFullYear();}
  const submits=r=>SUBMIT.includes(r.stage);
  return {brief,subtitle,finished,submits,venues,deadline,lastEdition,siteKey,day};
 });

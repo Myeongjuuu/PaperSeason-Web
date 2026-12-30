@@ -2,7 +2,7 @@
 
 [English](README.md) | **한국어**
 
-[사이트 열기](https://openprojectarchive.github.io/PaperSeason/?lang=ko) · [워크숍 탐색](https://openprojectarchive.github.io/PaperSeason/workshops.html?lang=ko)
+[사이트 열기](https://openprojectarchive.github.io/PaperSeason-Web/?lang=ko) · [워크숍 탐색](https://openprojectarchive.github.io/PaperSeason-Web/workshops.html?lang=ko)
 
 연구 학회를 찾고 공식 마감을 비교하며, 준비 중인 학회의 일정을 모아보세요.
 

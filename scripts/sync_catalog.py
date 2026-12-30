@@ -11,6 +11,7 @@ import hashlib
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
+from difflib import SequenceMatcher
 from datetime import date, datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
@@ -18,6 +19,7 @@ from urllib.parse import quote, urljoin, urlsplit
 
 from sync_dates import fetch
 import submission
+import workshop_lists
 from workshop_dates import DATE, cfp_links, date_of, day_of, extract as extract_dates, read, tidy
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +36,27 @@ FAMILIES = [
     {'parent': 'EACL', 'parser': 'eacl', 'list': 'https://{year}.eacl.org/program/workshops/', 'field': 'NLP'},
     {'parent': 'NAACL', 'parser': 'eacl', 'list': 'https://{year}.naacl.org/program/workshops/', 'field': 'NLP'},
     {'parent': 'EMNLP', 'parser': 'eacl', 'list': 'https://{year}.emnlp.org/program/workshops/', 'field': 'NLP'},
+    # `list` may name several known addresses; `home` is searched for a link when none of them answers.
+    {'parent': 'COLM', 'parser': 'cvpr', 'list': 'https://colm.cc/Conferences/{year}/Workshops', 'dates': 'https://colm.cc/Conferences/{year}/Dates', 'field': 'NLP'},
+    {'parent': 'AISTATS', 'parser': 'cvpr', 'list': 'https://virtual.aistats.org/Conferences/{year}/Workshops', 'dates': 'https://virtual.aistats.org/Conferences/{year}/Dates', 'field': 'ML'},
+    {'parent': 'UAI', 'parser': 'h2', 'list': 'https://www.auai.org/uai{year}/workshops', 'home': 'https://www.auai.org/uai{year}/', 'field': 'ML'},
+    {'parent': 'IJCAI', 'parser': 'table', 'list': 'https://{year}.ijcai.org/accepted-workshops/', 'home': 'https://{year}.ijcai.org/', 'field': 'AI'},
+    {'parent': 'ICRA', 'parser': 'table', 'list': 'https://{year}.ieee-icra.org/program/workshops-and-tutorials/', 'home': 'https://{year}.ieee-icra.org/', 'field': 'Robotics'},
+    {'parent': 'IROS', 'parser': 'embedded', 'list': 'https://{year}.ieee-iros.org/program/workshops-tutorials/', 'home': 'https://{year}.ieee-iros.org/', 'field': 'Robotics'},
+    {'parent': 'CoRL', 'parser': 'links', 'list': 'https://www.corl.org/program/workshops', 'field': 'Robotics'},
+    {'parent': 'ICASSP', 'parser': 'numbered', 'list': 'https://{year}.ieeeicassp.org/satellite-workshops/', 'home': 'https://{year}.ieeeicassp.org/', 'field': 'Speech'},
+    {'parent': 'INTERSPEECH', 'parser': 'auto', 'list': ['https://interspeech{year}.org/program/satellite-events/', 'https://interspeech{year}.org/program/satellite_events/'], 'home': 'https://interspeech{year}.org/', 'field': 'Speech'},
+    {'parent': 'MICCAI', 'parser': 'table', 'list': 'https://conferences.miccai.org/{year}/en/workshops.asp', 'home': 'https://conferences.miccai.org/{year}/en/', 'field': 'BiomedicalImaging'},
+    {'parent': 'ISBI', 'parser': 'h2', 'list': 'https://biomedicalimaging.org/{year}/workshops/', 'home': 'https://biomedicalimaging.org/{year}/', 'field': 'BiomedicalImaging'},
+    {'parent': 'EMBC', 'parser': 'h3', 'list': 'https://embc.embs.org/{year}/pre-conference-workshops/', 'home': 'https://embc.embs.org/{year}/', 'field': 'BiomedicalEngineering'},
+    {'parent': 'BHI', 'parser': 'h3', 'list': 'https://bhi.embs.org/{year}/program/workshops-1/', 'home': 'https://bhi.embs.org/{year}/', 'field': 'BiomedicalEngineering'},
+    {'parent': 'COSYNE', 'parser': 'organizers', 'list': 'https://www.cosyne.org/workshops-program', 'field': 'ComputationalNeuroscience'},
+    {'parent': 'CCN', 'parser': 'h2', 'list': 'https://{year}.ccneuro.org/satellite-events/', 'home': 'https://{year}.ccneuro.org/', 'field': 'ComputationalNeuroscience'},
+    {'parent': 'CNS*', 'parser': 'sched', 'list': 'https://cns{year}.sched.com/overview/type/Workshop', 'field': 'ComputationalNeuroscience'},
+    {'parent': 'OHBM', 'parser': 'auto', 'home': 'https://humanbrainmapping.org/ohbm-{year}/', 'field': 'Neuroscience'},
+    {'parent': 'SfN', 'parser': 'auto', 'home': 'https://www.sfn.org/meetings/neuroscience-{year}', 'field': 'Neuroscience'},
+    {'parent': 'BCI Meeting', 'parser': 'auto', 'home': 'https://bcisociety.org/bci-meeting/', 'field': 'BCI'},
+    {'parent': 'Winter BCI', 'parser': 'auto', 'home': 'https://brain.korea.ac.kr/bci{year}/', 'field': 'BCI'},
 ]
 TOPICS = [
     ('Speech', r'speech|spoken|audio|music|acoustic|\bvoice'),
@@ -80,7 +103,8 @@ def _announced(html, marker):
 def extract(config, html):
     """[{id, title, url}] from one official list page."""
     mode = config['parser']; items = []; source = config['source']
-    if mode == 'neurips':
+    if mode in workshop_lists.READERS: items = [] if workshop_lists.is_call(html) else workshop_lists.READERS[mode](html, source)
+    elif mode == 'neurips':
         start = html.find('Accepted workshops'); part = html[start:] if start >= 0 else ''
         for block in re.findall(r'<ol\b[^>]*>(.*?)</ol>', part, re.I | re.S): items += anchors(block)
         items = items or _announced(html, r'accepted workshops|<h[12][^>]*>[^<]*workshops')
@@ -145,6 +169,38 @@ def names_edition(html, parent, year):
     return bool(re.search(rf'\b{re.escape(parent)}\b.{{0,8}}\b(?:20)?{year % 100}\b|\b{year} (?:accepted )?workshops', headings, re.I)) and not re.search(rf'\b{re.escape(parent)}[ -]*(?!{year})20\d\d\b', headings, re.I)
 
 
+def confirms_edition(html, family, year):
+    """names_edition, or for sites that name the edition only in the running text, that text."""
+    parent = family['parent']
+    if names_edition(html, parent, year): return True
+    page = read(html); headings = ' '.join(page.headings)
+    if family['parser'] not in workshop_lists.READERS or re.search(rf'\b(?!{year})20\d\d\b', headings): return False
+    # The address of one edition, whose title gives the same year, needs no venue name.
+    known = family.get('list', family.get('home', '')); known = known if isinstance(known, str) else known[0]
+    return '{year}' in known and str(year) in headings or bool(re.search(rf'\b{re.escape(parent)}\W{{0,3}}{year}', ' '.join(page.lines), re.I))
+
+
+def matched(old, items, source):
+    """Give each listed workshop the id it already had, even after its address or title changed.
+
+    Readers save workshops by id, so a new id would drop their star and the date history.
+    Only an unambiguous match counts; two candidates mean a separate workshop.
+    """
+    def key(title): return re.sub(r'\W+', ' ', title.lower()).strip()
+    def address(i): return None if i['url'].split('#')[0] == source else re.sub(r'^https?://(?:www\.)?', '', i['url']).rstrip('/').lower()
+    ids = {i['id'] for i in old}; left = [i for i in old if i['id'] not in {n['id'] for n in items}]; out = {}
+    waiting = [n for n in items if n['id'] not in ids]
+    def pair(same):
+        for n in list(waiting):
+            hits = [o for o in left if same(o, n)]
+            if len(hits) == 1 and sum(same(hits[0], m) for m in waiting) == 1:
+                out[n['id']] = hits[0]['id']; left.remove(hits[0]); waiting.remove(n)
+    pair(lambda o, n: key(o['title']) == key(n['title']))
+    pair(lambda o, n: address(o) is not None and address(o) == address(n))
+    pair(lambda o, n: SequenceMatcher(None, key(o['title']), key(n['title'])).ratio() >= .9)
+    return [{**n, 'id': out.get(n['id'], n['id'])} for n in items]
+
+
 def copied(items, groups, parent):
     """True when a 'new' list is still last year's page under a new address."""
     urls = {i['url'].rstrip('/') for i in items}; titles = {i['title'].lower() for i in items}
@@ -158,8 +214,35 @@ def copied(items, groups, parent):
 def text(url, get): return get(url)[0].decode('utf-8', errors='replace')
 
 
+def find_list(family, year, get):
+    """(address, page) of the first official address that holds this edition's list."""
+    if 'blog' in family: url = find_source(family, year, get); return url, text(url, get)
+    known = family.get('list', []); known = [known] if isinstance(known, str) else known
+    tried = []; problem = None
+    def attempt(url):
+        nonlocal problem
+        if url in tried: return None
+        tried.append(url)
+        try:
+            html = text(url, get)
+            if not confirms_edition(html, family, year): raise ValueError('Page does not name this edition')
+            if extract({**family, 'year': year, 'source': url}, html): return url, html
+            raise LookupError('Official list has no workshops yet')
+        except Exception as exc: problem = problem or exc
+    for url in known:
+        found = attempt(url.format(year=year, yy=year % 100))
+        if found: return found
+    if 'home' in family:
+        home = family['home'].format(year=year)
+        try: page = text(home, get)
+        except Exception as exc: page = ''; problem = problem or exc
+        for url in workshop_lists.list_links(page, home):
+            found = attempt(url)
+            if found: return found
+    raise problem or LookupError('No workshop list linked from the official site yet')
+
+
 def find_source(family, year, get):
-    if 'list' in family: return family['list'].format(year=year, yy=year % 100)
     posts = json.loads(text(f"{family['blog']}/wp-json/wp/v2/posts?search=workshops+{year}&per_page=30&_fields=date,link,title", get))
     link = announcement(posts, year)
     if not link: raise LookupError('Accepted-workshop announcement not published yet')
@@ -269,7 +352,21 @@ def crawl(item, year, meeting, get, parent='', guide=None):
     return ('published' if have - {'conference'} else 'partial' if have else 'not_found'), sorted(found, key=day_of), '', why
 
 
+def waiting_page(family, year):
+    known = family.get('dates') or family.get('home') or family.get('list') or family.get('blog')
+    return (known if isinstance(known, str) else known[0]).format(year=year, yy=year % 100)
+
+
+def mark_over(groups, meetings):
+    """An edition without known days is over once only a later one is registered."""
+    for g in groups:
+        later = any(name == g['parent'] and year > g['year'] for name, year in meetings)
+        if g['items'] and not g.get('meeting') and later and (g['parent'], g['year']) not in meetings: g['over'] = True
+        else: g.pop('over', None)
+
+
 def finished(group, today):
+    if group.get('over'): return True
     end = (group.get('meeting') or {}).get('end') or f"{group['year']}-12-31"
     return end < today.isoformat()
 
@@ -294,21 +391,29 @@ def refresh(old, venues, get, now, workers=12):
         source = (prior or {}).get('source'); details = None
         if prior and prior['items'] and finished(group, today): return {**entry, 'status': 'finished'}, group, common, details
         try:
-            source = source if source and prior['items'] else find_source(family, year, get)
-            html = text(source, get); config = {**family, 'year': year, 'source': source}
-            if not (prior and prior['items']) and not names_edition(html, family['parent'], year): raise ValueError('Page does not name this edition')
+            had = prior['items'] if prior else []
+            if source and had: html = text(source, get)
+            else: source, html = find_list(family, year, get)
+            config = {**family, 'year': year, 'source': source}
+            # An address without a year moves on to the next edition; its list then belongs to that one.
+            if (not had or str(year) not in source and f'{year % 100}' not in urlsplit(source).path) and not confirms_edition(html, family, year): raise ValueError('Page does not name this edition')
             items = extract(config, html); common = common or guidance(html, year, source)
             if family['parser'] == 'aaai' and items: details = aaai_details(html, text(urljoin(source, 'list/'), get), year, source)
+            if family['parser'] == 'numbered' and items: details = workshop_lists.numbered_details(html, year, source)
             entry.update(source=source)
             if not items: raise LookupError('Official list has no workshops yet')
-            ids = {i['id']: i for i in group['items']}
+            # Half a list is a page that failed to load, not half the workshops withdrawn.
+            if len(had) >= 6 and len(items) * 2 < len(had): raise ValueError('Official list is suddenly much shorter')
+            items = matched(had, items, source)
+            ids = {i['id']: i for i in had}
             group.update(source=source, checked_at=now, status='synced', added=len({i['id'] for i in items} - set(ids)), removed=len(set(ids) - {i['id'] for i in items}),
                          items=[{**ids.get(i['id'], {}), **i} for i in items])
+            group.pop('message', None)
             entry['status'] = 'listed'
         except Exception as exc:
             entry.update(status='error' if group['items'] else 'waiting', message=str(exc)[:180])
             if group['items']: group.update(status='error', message=str(exc)[:180], checked_at=now)
-            else: group.update(source=source or family.get('dates', '').format(year=year) or family.get('list', '').format(year=year, yy=year % 100), checked_at=now, status='waiting')
+            else: group.update(source=waiting_page(family, year), checked_at=now, status='waiting')
         return entry, group, common, details
 
     with ThreadPoolExecutor(workers) as pool: results = list(pool.map(lookup, jobs))
@@ -319,11 +424,15 @@ def refresh(old, venues, get, now, workers=12):
         group['guidance'] = merge(group.get('guidance', []), common, now)
         # The parent's workshop days are a better edition check than its main programme.
         report.append(entry)
-        if not group['items'] and not group['guidance']: continue
+        # A registered edition is shown as awaited, so readers see that it is being watched.
+        if not group['items'] and not group['guidance'] and (key not in meetings or finished(group, today)):
+            if key in known: groups.remove(known[key])
+            continue
         group['_details'] = details
         if key in known: groups[groups.index(known[key])] = group
         else: groups.append(group)
 
+    mark_over(groups, meetings)
     work = []
     for g in groups:
         details = g.pop('_details', None); field = next((f['field'] for f in FAMILIES if f['parent'] == g['parent']), 'ML')
@@ -346,7 +455,7 @@ def refresh(old, venues, get, now, workers=12):
             section = sections.get(number, ''); base = extract_dates(section, i['url'], g['year'], meeting) if section else []
             base = [r for r in base if r['stage'] != 'conference'] + ([days[number]] if number in days else [])
             # The workshop's own site can carry a later extension than the parent's copy.
-            site = next((u for t, u in reversed(anchors(section)) if urlsplit(u).scheme in ('http', 'https') and not re.search(r'aaai\.org|wordpress\.org|openreview|easychair|cmt3|overleaf|google\.com/maps|forms\.gle|docs\.google|linkedin|scholar|twitter|x\.com|github\.com|arxiv|doi\.org', u)), None)
+            site = i['url'] if number and workshop_lists.is_site(i['url'], g['source']) else next((u for t, u in reversed(anchors(section)) if urlsplit(u).scheme in ('http', 'https') and not re.search(r'aaai\.org|wordpress\.org|openreview|easychair|cmt3|overleaf|google\.com/maps|cmsworkshops|cdn-cgi|forms\.gle|docs\.google|linkedin|scholar|twitter|x\.com|github\.com|arxiv|doi\.org', u)), None)
             why = 'not_stated'
             copy = submission.find(section, i['url'], g['parent'], g['year']) if section and guide is not None else None
             if site:
@@ -384,7 +493,7 @@ def browser_copy(data):
     groups = []
     for g in data['groups']:
         items = [{k: v for k, v in i.items() if k in ('id', 'title', 'url', 'site', 'field', 'missing')} | {'dates': [slim(r) for r in i.get('dates', [])]} | submission.public(i.get('submission') if ahead(g, i) else None) for i in g['items']]
-        groups.append({k: v for k, v in g.items() if k in ('parent', 'year', 'source', 'checked_at', 'status', 'meeting')} | {'guidance': [slim(r) for r in g.get('guidance', [])], 'items': items})
+        groups.append({k: v for k, v in g.items() if k in ('parent', 'year', 'source', 'checked_at', 'status', 'meeting', 'over')} | {'guidance': [slim(r) for r in g.get('guidance', [])], 'items': items})
     return {'checked_at': data['checked_at'], 'groups': groups}
 
 

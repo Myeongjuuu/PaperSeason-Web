@@ -1,7 +1,7 @@
 (() => {
 'use strict';
 const el=document.querySelector('#workshops'),data=window.WORKSHOP_CATALOG||{groups:[]},W=window.PaperWorkshops,esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let lang=document.documentElement.lang,zone='original',q='',shown=new Set(),pastOpen=false;
+let lang=document.documentElement.lang,zone='original',q='',shown=new Set(),pastOpen=false,awaitedOpen=false;
 const bi=(a,b)=>lang==='ko'?a:b,open=i=>!!W.deadline(i)?.open,opens=g=>g.items.filter(open).length,LIMIT=12;
 // Start where something can still be submitted.
 let index=data.groups.map((g,i)=>[opens(g),i]).sort((a,b)=>b[0]-a[0]||a[1]-b[1])[0]?.[1]??0;
@@ -35,17 +35,18 @@ function render(){
  const due=([,i])=>W.day(W.deadline(i).record),ready=pool.filter(([,i])=>open(i)).sort((a,b)=>due(a).localeCompare(due(b))),closed=pool.filter(([,i])=>W.deadline(i)&&!open(i)).sort((a,b)=>due(b).localeCompare(due(a))),none=pool.filter(([,i])=>!W.deadline(i));
  const reasons=Object.keys(MISSING).map(k=>[k,none.filter(([,i])=>(MISSING[i.missing]?i.missing:'not_stated')===k)]).filter(([,l])=>l.length);
  const fold=(key,title,count,body,first)=>count?`<details class="catalog-fold" data-fold="${key}" ${q||first?'open':''}><summary>${title}<span>${count}</span></summary>${body}</details>`:'';
- const tabs=data.groups.map((x,i)=>[x,i]),old=tabs.filter(([x])=>W.finished(x)),current=tabs.filter(([x])=>!W.finished(x));
+ const tabs=data.groups.map((x,i)=>[x,i]),old=tabs.filter(([x])=>W.finished(x)),live=tabs.filter(([x])=>!W.finished(x)),bare=x=>!x.items.length&&!x.guidance?.length,current=live.filter(([x])=>!bare(x)),awaited=live.filter(([x])=>bare(x));
  const empty=q?bi('검색어에 맞는 워크숍이 없습니다.','No workshops match your search.'):bi('채택된 워크숍 목록이 아직 발표되지 않았습니다. 발표되면 자동으로 추가됩니다.','The accepted workshops have not been announced yet. They are added automatically once published.');
  el.innerHTML=`<div class="workshop-browser-heading"><div><h2 id="workshop-browser-title">${bi('학회별로 워크숍 찾기','Find workshops by conference')}</h2><p>${bi('학회를 고르거나 연구 주제로 검색하세요. 이름을 누르면 공식 사이트, ‘제출하기’를 누르면 제출 시스템이 열립니다.','Pick a conference or search a topic. A name opens the official site; Submit opens the submission system.')}</p></div></div>
  <div class="catalog-controls"><label><span>${bi('모든 학회에서 주제로 검색','Search a topic across all conferences')}</span><input id="catalog-query" type="search" value="${esc(q)}" placeholder="${bi('예: brain, robotics, language','e.g. brain, robotics, language')}"></label></div>
  <div class="catalog-tabs" role="group" aria-label="${bi('상위 학회와 연도','Parent conference and edition')}">${current.map(x=>tab(...x)).join('')}</div>${old.length?`<details class="catalog-past" ${pastOpen||!q&&W.finished(g)?'open':''}><summary>${bi('지난 회차 보기','Past editions')}</summary><div class="catalog-tabs">${old.map(x=>tab(...x)).join('')}</div></details>`:''}
+ ${awaited.length?`<details class="catalog-past" data-awaited ${awaitedOpen||!q&&bare(g)?'open':''}><summary>${bi(`목록 발표를 기다리는 학회 ${awaited.length}곳`,`${awaited.length} conferences yet to announce workshops`)}</summary><div class="catalog-tabs">${awaited.map(x=>tab(...x)).join('')}</div></details>`:''}
  ${q?'':common(g)}${ready.length?`<h3 class="catalog-section">${bi('지금 낼 수 있는 워크숍','Open for submission')}<span>${ready.length}</span></h3>${rows('open',ready)}`:''}
  ${fold('closed',bi('제출이 끝난 워크숍','Submission closed'),closed.length,rows('closed',closed),!ready.length)}
  ${fold('none',bi('마감일이 확인되지 않은 워크숍','Deadline not confirmed'),none.length,reasons.map(([k,l])=>`<p class="catalog-reason">${bi(...MISSING[k])}</p>${rows(k,l)}`).join(''),!ready.length&&!closed.length)}
  ${pool.length?'':`<p class="catalog-empty">${empty}</p>`}<p class="catalog-checked">${g.status==='error'&&!q?bi('목록 갱신을 확인 중이며 마지막 확인 내용을 표시합니다. ','This list could not be refreshed; the last verified copy is shown. '):''}${bi('날짜는 각 공식 사이트에서 자동으로 읽었습니다. 제출 전에 공식 안내를 한 번 더 확인하세요.','Dates are read automatically from each official site. Check the site before submitting.')} ${g.items.length&&!q?`<a href="${esc(g.source)}" target="_blank" rel="noopener noreferrer">${bi('공식 채택 목록','Official accepted list')}</a> · `:''}${bi('확인','Checked')} ${esc(g.checked_at?.slice(0,10)||'')}</p>`;
 }
-el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.catalog!==undefined){pastOpen=!!el.querySelector('.catalog-past')?.open;index=Number(b.dataset.catalog);q='';shown=new Set();render();el.querySelector(`[data-catalog="${index}"]`).focus({preventScroll:true});}if(b.dataset.more){shown.add(b.dataset.more);const folds=[...el.querySelectorAll('.catalog-fold[open]')].map(x=>x.dataset.fold);render();for(const k of folds)el.querySelector(`[data-fold="${k}"]`).open=true;}});
+el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.catalog!==undefined){pastOpen=!!el.querySelector('.catalog-past:not([data-awaited])')?.open;awaitedOpen=!!el.querySelector('[data-awaited]')?.open;index=Number(b.dataset.catalog);q='';shown=new Set();render();el.querySelector(`[data-catalog="${index}"]`).focus({preventScroll:true});}if(b.dataset.more){shown.add(b.dataset.more);const folds=[...el.querySelectorAll('.catalog-fold[open]')].map(x=>x.dataset.fold);render();for(const k of folds)el.querySelector(`[data-fold="${k}"]`).open=true;}});
 el.addEventListener('input',e=>{if(e.target.id!=='catalog-query')return;const start=e.target.selectionStart;q=e.target.value;shown=new Set();render();const input=el.querySelector('#catalog-query');input.focus();input.setSelectionRange(start,start);});
 document.addEventListener('paper-season:render',e=>{if(lang!==e.detail.lang||zone!==e.detail.zone){lang=e.detail.lang;zone=e.detail.zone;render();}});render();
 })();

@@ -8,7 +8,7 @@
 
 ## 공개 페이지
 
-[Paper Season 열기](https://openprojectarchive.github.io/PaperSeason/)
+[Paper Season 열기](https://openprojectarchive.github.io/PaperSeason-Web/)
 
 ## 현재 구현
 
@@ -56,7 +56,7 @@ http://127.0.0.1:8765 에서 확인합니다. `index.html` 직접 열기도 가�
 4. **Actions → Publish Paper Season → Run workflow**를 실행합니다.
 5. **Settings → Actions → General → Workflow permissions**에서 저장소 데이터 커밋을 위한 쓰기 권한이 허용되어야 합니다. 조직 정책 / 브랜치 보호로 직접 push가 차단되면 워크플로가 실패하므로 저장소 정책에 맞는 PR 흐름으로 수정해야 합니다.
 
-배포 후 `https://사용자명.github.io/저장소명/`에서 동작합니다. 이 저장소는 GitHub Actions로 배포합니다. 공개 주소: https://openprojectarchive.github.io/PaperSeason/
+배포 후 `https://사용자명.github.io/저장소명/`에서 동작합니다. 이 저장소는 GitHub Actions로 배포합니다. 공개 주소: https://openprojectarchive.github.io/PaperSeason-Web/
 
 워크플로는 **6시간 간격 (UTC 00:17 / 06:17 / 12:17 / 18:17)**, 수동 실행, `main` push 시 실행됩니다. GitHub 스케줄은 정시 실행을 보장하지 않으며 비활성 저장소에서는 중단될 수 있습니다. 화면의 마지막 실행 시각으로 동작 상태를 확인할 수 있습니다.
 
@@ -123,10 +123,10 @@ NeurIPS 공식 채택 목록: https://blog.neurips.cc/2026/08/10/announcing-the-
 
 `scripts/sync_catalog.py`가 6시간마다 네 단계를 실행합니다. 워크숍별 등록은 필요하지 않습니다.
 
-1. **목록 발견** — 올해와 내년의 공식 채택 목록을 찾습니다. NeurIPS·ICLR·ICML은 공식 블로그 검색에서 해당 연도의 발표 글을, 나머지는 연도별 공식 주소를 확인합니다. 페이지가 학회명과 연도를 밝히지 않거나, 새 주소에 지난해 목록이 그대로 있으면 등록하지 않습니다. 새 학회는 `FAMILIES`에 한 줄로 추가합니다.
+1. **목록 발견** — 수록된 모든 본 학회에 대해 올해와 내년의 공식 채택 목록을 찾습니다(위성 행사 포함). NeurIPS·ICLR·ICML은 공식 블로그 검색에서 해당 연도의 발표 글을, 나머지는 `list`의 알려진 공식 주소를 확인하고, 없으면 `home`의 공식 홈페이지에서 워크숍 목록 링크를 찾습니다. 페이지가 학회명과 연도를 밝히지 않거나, 새 주소에 지난해 목록이 그대로 있으면 등록하지 않습니다. 새 학회는 `FAMILIES`에 한 줄로 추가합니다. 빠뜨리면 테스트가 실패합니다. 목록 형식별 읽기 규칙은 `scripts/workshop_lists.py`에 있습니다. 목록이 갑자기 절반 미만으로 줄면 오류로 보고 이전 목록을 유지합니다. OHBM·SfN·BCI Meeting·Winter BCI처럼 목록 주소가 알려지지 않은 학회는 홈페이지에 링크가 생기는지만 확인하며, 그때까지 ‘목록 발표를 기다리는 학회’로 표시합니다.
 2. **공통 일정** — 목록 발표 전에는 학회의 Dates 페이지에서 워크숍 권장 제출일, 채택 통보 기한, 개최일을 읽어 `guidance`에 저장합니다. 개별 워크숍 마감으로 복사하지 않으며 화면에 ‘공통’으로 표시합니다.
 3. **개별 날짜** — 각 워크숍 사이트와 같은 사이트의 CFP 페이지(최대 2개)를 `scripts/workshop_dates.py`의 공통 규칙으로 읽습니다.
-4. **병합** — 바뀐 날짜는 `previous`와 `change_kind`로 남기고, 접속 실패나 단계 소실 시 마지막 확인값을 유지합니다. 끝난 회차는 다시 수집하지 않습니다.
+4. **병합** — 워크숍의 주소나 제목이 바뀌어도 같은 회차 안에서 하나로 특정되면 기존 ID를 유지해 관심 표시와 변경 기록이 이어집니다. 바뀐 날짜는 `previous`와 `change_kind`로 남기고, 접속 실패나 단계 소실 시 마지막 확인값을 유지합니다. 끝난 회차는 다시 수집하지 않습니다.
 
 날짜는 틀리게 보여주는 것보다 비워 두는 쪽을 택합니다. 다음은 수록하지 않습니다: 연도가 없는 날짜, 회차 범위를 벗어난 날짜(지난해 내용이 남은 사이트), 챌린지·공유 과제·데모·제안서 마감, 같은 이름으로 서로 다른 날짜가 적힌 경우, 결과 발표가 제출 마감보다 빠른 경우, 미확정(TBD) 개최일. JavaScript로만 그려지는 사이트와 이미지 속 날짜도 읽지 못합니다. 이때 화면에는 ‘마감일 확인 필요’와 공식 링크가 표시됩니다.
 
@@ -192,7 +192,7 @@ ECCV는 2026년 기록이며 ‘지난 일정 포함’으로 볼 수 있습니�
 
 ## Official workshop directories
 
-`sync_catalog.py` discovers each edition's accepted-workshop list and reads the deadlines published on every workshop's own site; see “매년 바뀌는 워크숍 자동 수집” above. No date or user progress is inherited by name similarity. Catalog identity includes parent conference, edition, official URL and title. A failed refresh retains the previous list and dates and marks its status. `workshop-venues.js` turns dated workshops into board, calendar and saved-venue entries on `workshops.html` only.
+`sync_catalog.py` discovers each edition's accepted-workshop list and reads the deadlines published on every workshop's own site; see “매년 바뀌는 워크숍 자동 수집” above. No date or user progress is inherited by name similarity. A new entry's id is derived from parent conference, edition, official URL and title; `matched` then keeps the existing id when the same edition's workshop is only renamed or given a new address. A failed refresh retains the previous list and dates and marks its status. `workshop-venues.js` turns dated workshops into board, calendar and saved-venue entries on `workshops.html` only.
 
 The optional personal paper tracker is collapsed by default. Saving a venue immediately builds an edition-specific preparation sequence from verified milestones, with paper/decision/camera-ready dates emphasized. Preparation hints are general guidance; they are not venue-specific mandatory rules.
 
@@ -203,7 +203,7 @@ The optional personal paper tracker is collapsed by default. Saving a venue imme
 
 ## GitHub 작업 계정
 
-현재 변경과 이후 데이터 갱신 커밋의 작성자 이름은 `Myeongjuuu`, 이메일은 `155465796+Myeongjuuu@users.noreply.github.com`을 사용합니다. 스케줄 실행과 push 인증은 저장소의 `GITHUB_TOKEN`을 사용하므로 Actions 실행 주체는 GitHub Actions일 수 있습니다. 사용자 개인 토큰을 저장소에 넣지 않습니다.
+현재 변경과 이후 데이터 갱신 커밋의 작성자 이름은 `Myeongjuuu`, 이메일은 `155465796+Myeongjuuu@users.noreply.github.com`을 사용합니다. 두 저장소의 워크플로도 이 이름으로 커밋합니다. 스케줄 실행과 push 인증은 저장소의 `GITHUB_TOKEN`을 사용하므로 Actions 실행 주체는 GitHub Actions일 수 있습니다. 사용자 개인 토큰을 저장소에 넣지 않습니다.
 
 검증: `python -m unittest discover -s scripts -p 'test_*.py'`, `node --check app.js`, `node --check personal.js`, `node --test scripts/test_personal.cjs`. 새 회차·트랙 분리·ARR 연결·출처 충돌·부분 실패·이전 날짜 보존의 회귀 테스트를 포함합니다.
 
