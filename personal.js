@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-const root=document.querySelector('#research'),workshops=document.body.dataset.page==='workshops',venues=window.CONFERENCES.filter(c=>(c.kind==='workshop')===workshops),stages=Object.fromEntries(window.STAGES.map(s=>[s.id,s]));
+const root=document.querySelector('#research'),workshops=document.body.dataset.page==='workshops',venues=window.CONFERENCES.filter(c=>document.body.dataset.page==='all'||(c.kind==='workshop')===workshops),stages=Object.fromEntries(window.STAGES.map(s=>[s.id,s]));
 const model={officialStages:v=>window.PaperSchedule.entries(v).filter(window.PaperSchedule.hasDate).sort((a,b)=>String(a.at||a.on||a.date||a.month).localeCompare(b.at||b.on||b.date||b.month))};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let lang=document.documentElement.lang,zone='original',saved=[],pickerQuery='',pickerField='all';

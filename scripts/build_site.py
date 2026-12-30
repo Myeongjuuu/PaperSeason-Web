@@ -11,7 +11,7 @@ def build(root=ROOT,destination=None):
     destination=destination or root/'_site';destination.mkdir(parents=True,exist_ok=True)
     versions={name:hashlib.sha256((root/name).read_bytes()).hexdigest()[:12] for name in ASSETS}
     for name in ASSETS+['.nojekyll']:shutil.copyfile(root/name,destination/name)
-    for name in ['index.html','workshops.html']:
+    for name in ['index.html','all.html','workshops.html']:
         html=(root/name).read_text(encoding='utf-8')
         for asset,version in versions.items():
             html=re.sub(r'((?:src|href)="'+re.escape(asset)+r')(?:\?[^" ]*)?"',lambda m:m[1]+'?v='+version+'"',html)

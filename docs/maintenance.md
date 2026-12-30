@@ -192,14 +192,14 @@ ECCV는 2026년 기록이며 일정 보드의 ‘종료된 일정’에서 볼 �
 
 ## Official workshop directories
 
-`sync_catalog.py` discovers each edition's accepted-workshop list and reads the deadlines published on every workshop's own site; see “매년 바뀌는 워크숍 자동 수집” above. No date or user progress is inherited by name similarity. A new entry's id is derived from parent conference, edition, official URL and title; `matched` then keeps the existing id when the same edition's workshop is only renamed or given a new address. A failed refresh retains the previous list and dates and marks its status. `workshop-venues.js` turns dated workshops into board, calendar and saved-venue entries on `workshops.html` only.
+`sync_catalog.py` discovers each edition's accepted-workshop list and reads the deadlines published on every workshop's own site; see “매년 바뀌는 워크숍 자동 수집” above. No date or user progress is inherited by name similarity. A new entry's id is derived from parent conference, edition, official URL and title; `matched` then keeps the existing id when the same edition's workshop is only renamed or given a new address. A failed refresh retains the previous list and dates and marks its status. `workshop-venues.js` turns dated workshops into board, calendar and saved-venue entries on `workshops.html` and `all.html`.
 
 The optional personal paper tracker is collapsed by default. Saving a venue immediately builds an edition-specific preparation sequence from verified milestones, with paper/decision/camera-ready dates emphasized. Preparation hints are general guidance; they are not venue-specific mandatory rules.
 
 
 ## Conference / workshop page separation
 
-`index.html` uses `data-page="conferences"`; `workshops.html` uses `data-page="workshops"`. App event generation, topic counts, calendar, timeline, process selector and saved-venue plans are built from the current page's scoped venue list. They never combine workshops into the default conference board. The workshop catalog loads only on `workshops.html`. Personal paper forms were removed from the interface; existing browser-stored paper records are not deleted or read into the UI. The main page retains the original board and shared design.
+`index.html` uses `data-page="conferences"`; `workshops.html` uses `data-page="workshops"`; `all.html` uses `data-page="all"` and shows both. `all.html` is `index.html` with the workshop scripts added, so change both together (a test compares them). The tabs under the filters link the three pages and carry the filters and scroll position over. App event generation, topic counts, calendar, timeline, process selector and saved-venue plans are built from the current page's scoped venue list. They never combine workshops into the default conference board. The workshop catalog does not load on `index.html`. Personal paper forms were removed from the interface; existing browser-stored paper records are not deleted or read into the UI. The main page retains the original board and shared design.
 
 ## GitHub 작업 계정
 
