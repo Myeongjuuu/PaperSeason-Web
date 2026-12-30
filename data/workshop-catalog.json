@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T06:01:25+00:00",
+ "checked_at": "2026-12-30T06:41:41+00:00",
  "groups": [
   {
    "items": [],
@@ -8,7 +8,7 @@
    "parser": "neurips",
    "meeting": {},
    "source": "https://neurips.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -22,7 +22,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -61,7 +61,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -1429,26 +1429,17 @@
        "end": "2027-02-22"
       }
      ],
-     "site_status": "published",
+     "site_status": "partial",
      "site_checked": "2026-12-30",
      "submission": {
       "items": [
        {
         "type": "full",
-        "max": 9,
-        "refs": "included",
-        "evidence": "Full-length papers (min of 5 pages, up to overall 9 pages including references in AAAI format )"
+        "max": 7,
+        "evidence": "We accept only full-length papers (min of 5 pages, up to overall 7 pages in the AAAI27 format)."
        }
       ],
-      "source": "http://aics.site/AICS2027/cfp.html",
-      "links": [
-       {
-        "system": "OpenReview",
-        "kind": "submit",
-        "url": "https://openreview.net/group?id=AAAI.org/2027/Workshop/AICS",
-        "dated": true
-       }
-      ]
+      "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/list/#AICS"
      }
     },
     {
@@ -2977,7 +2968,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2993,7 +2984,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3016,7 +3007,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3290,7 +3281,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3310,7 +3301,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -4171,7 +4162,7 @@
     "end": "2027-06-05"
    },
    "source": "https://2027.naacl.org/program/workshops/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4774,7 +4765,7 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2027.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -4787,7 +4778,7 @@
    "parser": "cvpr",
    "meeting": {},
    "source": "https://colm.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4801,7 +4792,7 @@
     "end": "2027-05-06"
    },
    "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4812,7 +4803,7 @@
    "parser": "h2",
    "meeting": {},
    "source": "https://www.auai.org/uai2027/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4826,7 +4817,7 @@
     "end": "2027-08-13"
    },
    "source": "https://2027.ijcai.org/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4840,7 +4831,7 @@
     "end": "2027-05-28"
    },
    "source": "https://2027.ieee-icra.org/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4854,7 +4845,7 @@
     "end": "2027-10-01"
    },
    "source": "https://2027.ieee-iros.org/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4865,7 +4856,7 @@
    "parser": "links",
    "meeting": {},
    "source": "https://www.corl.org/program/workshops",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5269,7 +5260,7 @@
     "end": "2027-05-21"
    },
    "source": "https://2027.ieeeicassp.org/satellite-workshops/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -5285,7 +5276,7 @@
     "end": "2027-09-02"
    },
    "source": "https://interspeech2027.org/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5299,7 +5290,7 @@
     "end": "2027-10-01"
    },
    "source": "https://conferences.miccai.org/2027/en/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5322,7 +5313,7 @@
      ],
      "site_status": "retained",
      "site_checked": "2026-12-30",
-     "site_message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+     "site_message": "<urlopen error timed out>"
     },
     {
      "id": "6abb63a9a05b2ea4",
@@ -5513,7 +5504,7 @@
     "end": "2027-05-28"
    },
    "source": "https://biomedicalimaging.org/2027/workshops/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -5529,7 +5520,7 @@
     "end": "2027-07-15"
    },
    "source": "https://embc.embs.org/2027/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5543,7 +5534,7 @@
     "end": "2027-03-16"
    },
    "source": "https://www.cosyne.org/workshops-program",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5557,7 +5548,7 @@
     "end": "2027-07-29"
    },
    "source": "https://2027.ccneuro.org/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5571,7 +5562,7 @@
     "end": "2027-07-14"
    },
    "source": "https://cns2027.sched.com/overview/type/Workshop",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5585,7 +5576,7 @@
     "end": "2027-06-30"
    },
    "source": "https://humanbrainmapping.org/ohbm-2027/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5599,7 +5590,7 @@
     "end": "2027-10-27"
    },
    "source": "https://www.sfn.org/meetings/neuroscience-2027",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5613,7 +5604,7 @@
     "end": "2027-06-10"
    },
    "source": "https://bcisociety.org/bci-meeting/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5627,7 +5618,7 @@
     "end": "2027-02-24"
    },
    "source": "https://brain.korea.ac.kr/bci2027/",
-   "checked_at": "2026-12-30T06:01:25+00:00",
+   "checked_at": "2026-12-30T06:41:41+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -35499,7 +35490,7 @@
    "parent": "NeurIPS",
    "year": 2027,
    "status": "waiting",
-   "message": "Accepted-workshop announcement not published yet"
+   "message": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "parent": "ICLR",
@@ -35510,7 +35501,7 @@
    "parent": "ICLR",
    "year": 2027,
    "status": "waiting",
-   "message": "Accepted-workshop announcement not published yet"
+   "message": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "parent": "ICML",
@@ -35521,7 +35512,7 @@
    "parent": "ICML",
    "year": 2027,
    "status": "waiting",
-   "message": "Accepted-workshop announcement not published yet"
+   "message": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "parent": "AAAI",
@@ -35781,7 +35772,7 @@
    "parent": "CCN",
    "year": 2027,
    "status": "waiting",
-   "message": "Official list has no workshops yet"
+   "message": "Page does not name this edition"
   },
   {
    "parent": "CNS*",
@@ -35792,7 +35783,7 @@
    "parent": "CNS*",
    "year": 2027,
    "status": "waiting",
-   "message": "HTTP Error 404: Not Found"
+   "message": "HTTP Error 403: Forbidden"
   },
   {
    "parent": "OHBM",
