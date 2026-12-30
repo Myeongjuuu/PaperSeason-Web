@@ -1,5 +1,5 @@
 window.PAPER_I18N = {
-  openWorkshops:['워크숍 따로 보기','Explore workshops'],backConferences:['학회 일정으로 돌아가기','Back to conferences'],workshopHeroTitle:['워크숍 탐색과 일정','Workshop discovery & dates'],workshopHeroIntro:['주요 학회의 공식 워크숍 목록과 개별 일정을 확인하세요.','Browse official workshop directories and individual workshop schedules.'],
+  kindConference:['학회','Conferences'],kindConferenceNote:['본 학회 투고·개최 일정','Submission and meeting dates'],kindWorkshop:['워크숍','Workshops'],kindWorkshopNote:['워크숍 찾기·제출 마감','Find workshops and deadlines'],workshopHeroTitle:['워크숍 탐색과 일정','Workshop discovery & dates'],workshopHeroIntro:['주요 학회의 공식 워크숍 목록과 개별 일정을 확인하세요.','Browse official workshop directories and individual workshop schedules.'],
   navWorkshops:['워크숍','Workshops'],
   backToTop:['맨 위로','Back to top'],
   venueKind:['학회 구분','Venue type'],mainConference:['본 학회','Main conference'],workshop:['워크숍','Workshop'],
