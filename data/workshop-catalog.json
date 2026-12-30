@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T05:06:48+00:00",
+ "checked_at": "2026-12-30T05:17:40+00:00",
  "groups": [
   {
    "items": [],
@@ -8,7 +8,7 @@
    "parser": "neurips",
    "meeting": {},
    "source": "https://neurips.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -22,7 +22,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -61,7 +61,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -2977,7 +2977,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2993,7 +2993,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3016,7 +3016,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3290,7 +3290,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3310,7 +3310,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -4171,19 +4171,611 @@
     "end": "2027-06-05"
    },
    "source": "https://2027.naacl.org/program/workshops/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
   {
-   "items": [],
+   "items": [
+    {
+     "id": "8fca457fea75247c",
+     "title": "10th Workshop on Automated Knowledge Base Construction (AKBC)",
+     "url": "https://www.akbc.ws/2026/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "f37fc04e6784d9b7",
+     "title": "3rd Workshop on Natural Language Processing meets Climate Change (ClimateNLP)",
+     "url": "https://nlp4climate.github.io/",
+     "field": "Science",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "325dc7774f726842",
+     "title": "11th Workshop on Financial Technology and Natural Language Processing (FinNLP - ACL SIG-FinTech)",
+     "url": "https://sigfintech.github.io/finnlp2026/index.html",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "conference",
+       "label": "Workshops",
+       "source": "https://sigfintech.github.io/finnlp2026/index.html",
+       "evidence": "At ACL 2027 in Kyoto, Japan. Workshops on 18–19 August 2027.",
+       "date": "2027-08-18",
+       "end": "2027-08-19"
+      }
+     ],
+     "site_status": "partial",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "807114bb86196d3e",
+     "title": "Improving Language Models through Learning from Dialogue Game Interaction (LM Playschool)",
+     "url": "https://lm-playschool.github.io",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated",
+     "submission": {
+      "items": [
+       {
+        "type": "short",
+        "max": 4,
+        "evidence": "Short papers of up to 4 pages of content; or"
+       },
+       {
+        "type": "full",
+        "max": 8,
+        "evidence": "Long papers of up to 8 pages of content."
+       }
+      ],
+      "source": "https://lm-playschool.github.io/submission-instructions",
+      "template": "https://github.com/acl-org/acl-style-files"
+     }
+    },
+    {
+     "id": "36d266d11241b302",
+     "title": "4th Workshop on Mathematical Natural Language Processing (MathNLP)",
+     "url": "https://sites.google.com/view/mathnlp2026",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "e0e27a68c55af6b4",
+     "title": "6th Workshop on Multilingual Representation Learning (associated with SIGTYP) (MRL)",
+     "url": "https://sigtyp.github.io/ws2026-mrl.html",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "6df3a46ff9e1f31f",
+     "title": "Natural Legal Language Processing (NLLP) Workshop 2026 (8th edition)",
+     "url": "https://nllpw.org/workshop/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "a062124349fe5bb2",
+     "title": "5th Workshop on NLP for Positive Impact (NLP4PI)",
+     "url": "https://sites.google.com/view/nlp4positiveimpact",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Deadline",
+       "source": "https://sites.google.com/view/nlp4positiveimpact/call-for-papers-2026",
+       "evidence": "Deadline: extended to July 14th, 2026, AoE",
+       "at": "2026-07-14T23:59:00-12:00",
+       "original": "2026-07-14 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification of Acceptance",
+       "source": "https://sites.google.com/view/nlp4positiveimpact/call-for-papers-2026",
+       "evidence": "Notification of Acceptance: August 23th , 2026",
+       "on": "2026-08-23",
+       "original": "2026-08-23 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-Ready Papers Due",
+       "source": "https://sites.google.com/view/nlp4positiveimpact/call-for-papers-2026",
+       "evidence": "Camera-Ready Papers Due: September 10th, 2026",
+       "at": "2026-09-10T23:59:00-12:00",
+       "original": "2026-09-10 23:59 AoE"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30"
+    },
+    {
+     "id": "fd7d6e9587c1a417",
+     "title": "Speech and Audio Language Models Workshop (2nd Edition) (SALMA)",
+     "url": "https://salma-workshop.github.io/salma-2026/",
+     "field": "Speech",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Paper Submission Deadline",
+       "source": "https://salma-workshop.github.io/salma-2026/call-for-papers/",
+       "evidence": "Paper Submission Deadline | July 27, 2026",
+       "at": "2026-07-27T23:59:00-12:00",
+       "original": "2026-07-27 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Acceptance Notifications",
+       "source": "https://salma-workshop.github.io/salma-2026/call-for-papers/",
+       "evidence": "Acceptance Notifications | September 9, 2026",
+       "on": "2026-09-09",
+       "original": "2026-09-09 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready Deadline",
+       "source": "https://salma-workshop.github.io/salma-2026/call-for-papers/",
+       "evidence": "Camera-ready Deadline | September 23, 2026",
+       "at": "2026-09-23T23:59:00-12:00",
+       "original": "2026-09-23 23:59 AoE"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30"
+    },
+    {
+     "id": "e0ea125b9d049146",
+     "title": "11th Workshop on Natural User-generated Text (W-NUT)",
+     "url": "https://noisy-text.github.io/2026",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "65ebc379bc60502b",
+     "title": "Language Understanding in the Human-Machine Era (LUHME)",
+     "url": "https://luhme.up.pt/",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Paper submission deadline",
+       "source": "https://luhme.up.pt/important-dates/",
+       "evidence": "15 July 2026 | Paper submission deadline",
+       "on": "2026-07-15",
+       "original": "2026-07-15 · 시각 미공개"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification of acceptance",
+       "source": "https://luhme.up.pt/important-dates/",
+       "evidence": "31 August 2026 | Notification of acceptance",
+       "on": "2026-08-31",
+       "original": "2026-08-31 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready papers",
+       "source": "https://luhme.up.pt/important-dates/",
+       "evidence": "10 September 2026 | Camera-ready papers",
+       "on": "2026-09-10",
+       "original": "2026-09-10 · 시각 미공개"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30"
+    },
+    {
+     "id": "f4bc0b1e4be0305d",
+     "title": "Tenth Widening NLP Workshop (WiNLP)",
+     "url": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Paper submission deadline",
+       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+       "evidence": "Paper submission deadline | July 26, 2026",
+       "at": "2026-07-26T23:59:00-12:00",
+       "original": "2026-07-26 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Acceptance notifications",
+       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+       "evidence": "Acceptance notifications | September 6, 2026",
+       "on": "2026-09-06",
+       "original": "2026-09-06 · 시각 미공개"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification",
+       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+       "evidence": "Notification: September 27, 2026",
+       "on": "2026-09-27",
+       "original": "2026-09-27 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready deadline",
+       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+       "evidence": "Camera-ready deadline | September 27, 2026",
+       "at": "2026-09-27T23:59:00-12:00",
+       "original": "2026-09-27 23:59 AoE"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30"
+    },
+    {
+     "id": "824574a9fa485756",
+     "title": "Fourth Arabic Natural Language Processing Conference (ArabicNLP)",
+     "url": "https://arabicnlp2026.sigarab.org",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "notification",
+       "label": "Notification of acceptance",
+       "source": "https://arabicnlp2026.sigarab.org",
+       "evidence": "August 20, 2026: Notification of acceptance",
+       "on": "2026-08-20",
+       "original": "2026-08-20 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready papers due",
+       "source": "https://arabicnlp2026.sigarab.org",
+       "evidence": "September 17 , 2026: Camera-ready papers due",
+       "at": "2026-09-17T23:59:00-12:00",
+       "original": "2026-09-17 23:59 AoE"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "15b41d967ab9c75e",
+     "title": "Eleventh Conference on Machine Translation (WMT)",
+     "url": "https://www2.statmt.org/wmt26/",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Paper submission deadline",
+       "source": "https://www2.statmt.org/wmt26/",
+       "evidence": "Paper submission deadline | 7 August 2026",
+       "at": "2026-08-07T23:59:00-12:00",
+       "original": "2026-08-07 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Paper notification",
+       "source": "https://www2.statmt.org/wmt26/",
+       "evidence": "Paper notification | 2 September 2026",
+       "on": "2026-09-02",
+       "original": "2026-09-02 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready version due",
+       "source": "https://www2.statmt.org/wmt26/",
+       "evidence": "Camera-ready version due | 11 September 2026",
+       "at": "2026-09-11T23:59:00-12:00",
+       "original": "2026-09-11 23:59 AoE"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30"
+    },
+    {
+     "id": "b7cdc26e10dd622e",
+     "title": "Accelerating language modeling research with cognitively plausible datasets (BabyLM)",
+     "url": "https://babylm.github.io/index.html",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "camera",
+       "label": "Camera-ready papers due",
+       "source": "https://babylm.github.io/index.html",
+       "evidence": "September 5, 2026: Camera-ready papers due",
+       "on": "2026-09-05",
+       "original": "2026-09-05 · 시각 미공개"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "d1fe24d703379f48",
+     "title": "Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)",
+     "url": "https://blackboxnlp.github.io/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "unreadable"
+    },
+    {
+     "id": "8ab1b1ed24349519",
+     "title": "Workshop on Document Intelligence and Understanding (DocInsights)",
+     "url": "https://docinsights-workshop.github.io/docinsights-2026/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "01cfd7a7bbb43e42",
+     "title": "Grounding Language Models: Learning Faithfully and Efficiently (GLM)",
+     "url": "https://groundlm.github.io/grouplm_emnlp2026/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "93bce30de9bf66f9",
+     "title": "Identifying, Measuring, Preventing, and Assessing Consequences of Bias in Speech LLMs (IMPACT-SPEECH)",
+     "url": "http://impactspeech.github.io/",
+     "field": "Speech",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated",
+     "submission": {
+      "links": [
+       {
+        "system": "Google Forms",
+        "kind": "submit",
+        "url": "https://forms.gle/vr9kprJCx9wweqWMA",
+        "dated": false
+       }
+      ],
+      "source": "http://impactspeech.github.io/call-for-papers.html"
+     }
+    },
+    {
+     "id": "473ecbfa5b085e62",
+     "title": "Seventh Workshop on Insights from Negative Results in NLP (Insights)",
+     "url": "https://insights-workshop.github.io/2026/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "88bc613135feadec",
+     "title": "13th Web-as-Corpus Workshop (WaC-13)",
+     "url": "https://wackyworkshop.org/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "f4c0edb76daddeeb",
+     "title": "Multimodal Interaction in Face-to-Face Dialogue (MINT)",
+     "url": "https://mintworkshop.github.io/2026/",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Direct paper submission deadline",
+       "source": "https://mintworkshop.github.io/2026/",
+       "evidence": "Direct paper submission deadline | July 22nd, 2026",
+       "on": "2026-07-22",
+       "original": "2026-07-22 · 시각 미공개"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification of acceptance",
+       "source": "https://mintworkshop.github.io/2026/",
+       "evidence": "Notification of acceptance | August 31st, 2026",
+       "on": "2026-08-31",
+       "original": "2026-08-31 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready paper due",
+       "source": "https://mintworkshop.github.io/2026/",
+       "evidence": "Camera-ready paper due | September 14th, 2026",
+       "on": "2026-09-14",
+       "original": "2026-09-14 · 시각 미공개"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30"
+    },
+    {
+     "id": "1c3837aad391112b",
+     "title": "Workshop on Open Reasoning Across Cultures & Languages (ORACLE)",
+     "url": "https://sites.google.com/view/workshoporacle/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated",
+     "submission": {
+      "items": [
+       {
+        "type": "full",
+        "max": 8,
+        "evidence": "We welcome contributions of previously unpublished papers, which could be either long (8 pages) or short (4 pages)"
+       },
+       {
+        "type": "short",
+        "max": 4,
+        "evidence": "We welcome contributions of previously unpublished papers, which could be either long (8 pages) or short (4 pages)"
+       }
+      ],
+      "source": "https://sites.google.com/view/workshoporacle/",
+      "template": "https://aclrollingreview.org/cfp#paper-submission-and-templates",
+      "review": "double"
+     }
+    },
+    {
+     "id": "bece07075408e775",
+     "title": "Pluralistic AI & NLP: Diversity-aware, Sociotechnical and Responsible Alignment (PANDORA)",
+     "url": "https://pandora-workshop.github.io/",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Direct Submission Deadline",
+       "source": "https://pandora-workshop.github.io/cfp",
+       "evidence": "Direct Submission Deadline: August 7, 2026",
+       "at": "2026-08-07T23:59:00-12:00",
+       "original": "2026-08-07 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Acceptance Notifications",
+       "source": "https://pandora-workshop.github.io/cfp",
+       "evidence": "Acceptance Notifications: September 10, 2026",
+       "on": "2026-09-10",
+       "original": "2026-09-10 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready Deadline",
+       "source": "https://pandora-workshop.github.io/cfp",
+       "evidence": "Camera-ready Deadline: ,September 23, 2026",
+       "at": "2026-09-23T23:59:00-12:00",
+       "original": "2026-09-23 23:59 AoE"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30"
+    },
+    {
+     "id": "32f18c623e63e58e",
+     "title": "Second Workshop for REsearch on Agent Language Models (REALM)",
+     "url": "https://realm-workshop.github.io/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    },
+    {
+     "id": "e525b5caa43cc0d4",
+     "title": "Third Workshop on Uncertainty-Aware NLP (UncertaiNLP)",
+     "url": "https://uncertainlp.github.io/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "unreadable"
+    },
+    {
+     "id": "cdbe943195ff48df",
+     "title": "10th Workshop on Online Abuse and Harms (WOAH)",
+     "url": "https://www.thewoah.org/",
+     "field": "NLP",
+     "dates": [
+      {
+       "stage": "paper",
+       "label": "Submission due",
+       "source": "https://www.thewoah.org/cfp.html",
+       "evidence": "Submission due | April 14, 2027",
+       "at": "2027-04-14T23:59:00-12:00",
+       "original": "2027-04-14 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification of acceptance",
+       "source": "https://www.thewoah.org/cfp.html",
+       "evidence": "Notification of acceptance | June 2, 2027",
+       "on": "2027-06-02",
+       "original": "2027-06-02 · 시각 미공개"
+      },
+      {
+       "stage": "camera",
+       "label": "Camera-ready papers due",
+       "source": "https://www.thewoah.org/cfp.html",
+       "evidence": "Camera-ready papers due | June 30, 2027",
+       "at": "2027-06-30T23:59:00-12:00",
+       "original": "2027-06-30 23:59 AoE"
+      },
+      {
+       "stage": "conference",
+       "label": "Workshop",
+       "source": "https://www.thewoah.org/cfp.html",
+       "evidence": "Workshop | 18–19 August 2027",
+       "date": "2027-08-18",
+       "end": "2027-08-19"
+      }
+     ],
+     "site_status": "published",
+     "site_checked": "2026-12-30",
+     "submission": {
+      "items": [
+       {
+        "type": "full",
+        "max": 8,
+        "refs": "excluded",
+        "evidence": "Academic Papers (long and short) : Long papers of up to 8 pages, excluding references, and short papers of up to 4 pages, excluding references"
+       },
+       {
+        "type": "short",
+        "max": 4,
+        "refs": "excluded",
+        "evidence": "Academic Papers (long and short) : Long papers of up to 8 pages, excluding references, and short papers of up to 4 pages, excluding references"
+       },
+       {
+        "type": "nonarchival",
+        "max": 2,
+        "refs": "excluded",
+        "evidence": "Non-Archival Submissions : Up to 2 pages, excluding references, to summarise and showcase in-progress work and work published elsewhere."
+       }
+      ],
+      "source": "https://www.thewoah.org/cfp.html",
+      "template": "https://github.com/acl-org/acl-style-files"
+     }
+    },
+    {
+     "id": "26ae6610d4e22964",
+     "title": "2nd Workshop on Sign Language Processing (WSLP 2026)",
+     "url": "https://exploration-lab.github.io/WSLP-2026/",
+     "field": "NLP",
+     "dates": [],
+     "site_status": "not_found",
+     "site_checked": "2026-12-30",
+     "missing": "not_stated"
+    }
+   ],
    "parent": "EMNLP",
    "year": 2027,
    "parser": "eacl",
    "meeting": {},
    "source": "https://2027.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
-   "status": "waiting",
+   "checked_at": "2026-12-30T05:17:40+00:00",
+   "status": "synced",
    "added": 28,
    "removed": 0,
    "guidance": []
@@ -4195,7 +4787,7 @@
    "parser": "cvpr",
    "meeting": {},
    "source": "https://colm.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4209,7 +4801,7 @@
     "end": "2027-05-06"
    },
    "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4220,7 +4812,7 @@
    "parser": "h2",
    "meeting": {},
    "source": "https://www.auai.org/uai2027/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4234,7 +4826,7 @@
     "end": "2027-08-13"
    },
    "source": "https://2027.ijcai.org/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4248,7 +4840,7 @@
     "end": "2027-05-28"
    },
    "source": "https://2027.ieee-icra.org/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4262,7 +4854,7 @@
     "end": "2027-10-01"
    },
    "source": "https://2027.ieee-iros.org/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4273,7 +4865,7 @@
    "parser": "links",
    "meeting": {},
    "source": "https://www.corl.org/program/workshops",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4677,9 +5269,9 @@
     "end": "2027-05-21"
    },
    "source": "https://2027.ieeeicassp.org/satellite-workshops/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "synced",
-   "added": 11,
+   "added": 0,
    "removed": 0,
    "guidance": []
   },
@@ -4693,7 +5285,7 @@
     "end": "2027-09-02"
    },
    "source": "https://interspeech2027.org/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4707,7 +5299,7 @@
     "end": "2027-10-01"
    },
    "source": "https://conferences.miccai.org/2027/en/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4920,9 +5512,9 @@
     "end": "2027-05-28"
    },
    "source": "https://biomedicalimaging.org/2027/workshops/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "synced",
-   "added": 8,
+   "added": 0,
    "removed": 0,
    "guidance": []
   },
@@ -4936,7 +5528,7 @@
     "end": "2027-07-15"
    },
    "source": "https://embc.embs.org/2027/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4950,7 +5542,7 @@
     "end": "2027-03-16"
    },
    "source": "https://www.cosyne.org/workshops-program",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4964,7 +5556,7 @@
     "end": "2027-07-29"
    },
    "source": "https://2027.ccneuro.org/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4978,7 +5570,7 @@
     "end": "2027-07-14"
    },
    "source": "https://cns2027.sched.com/overview/type/Workshop",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4992,7 +5584,7 @@
     "end": "2027-06-30"
    },
    "source": "https://humanbrainmapping.org/ohbm-2027/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5006,7 +5598,7 @@
     "end": "2027-10-27"
    },
    "source": "https://www.sfn.org/meetings/neuroscience-2027",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5020,7 +5612,7 @@
     "end": "2027-06-10"
    },
    "source": "https://bcisociety.org/bci-meeting/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5034,7 +5626,7 @@
     "end": "2027-02-24"
    },
    "source": "https://brain.korea.ac.kr/bci2027/",
-   "checked_at": "2026-12-30T05:06:48+00:00",
+   "checked_at": "2026-12-30T05:17:40+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -34911,8 +35503,7 @@
   {
    "parent": "ICLR",
    "year": 2026,
-   "source": "https://blog.iclr.cc/2026/01/13/iclr2026-workshops/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "ICLR",
@@ -34946,8 +35537,7 @@
   {
    "parent": "CVPR",
    "year": 2026,
-   "source": "https://cvpr.thecvf.com/Conferences/2026/Workshops",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "CVPR",
@@ -34981,8 +35571,7 @@
   {
    "parent": "ACL",
    "year": 2026,
-   "source": "https://2026.aclweb.org/program/workshops/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "ACL",
@@ -35006,7 +35595,7 @@
    "parent": "NAACL",
    "year": 2026,
    "status": "waiting",
-   "message": "<urlopen error [Errno 11001] getaddrinfo failed>"
+   "message": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "parent": "NAACL",
@@ -35017,21 +35606,18 @@
   {
    "parent": "EMNLP",
    "year": 2026,
-   "source": "https://2026.emnlp.org/program/workshops/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "EMNLP",
    "year": 2027,
    "source": "https://2027.emnlp.org/program/workshops/",
-   "status": "waiting",
-   "message": "New address still shows another edition's list"
+   "status": "listed"
   },
   {
    "parent": "COLM",
    "year": 2026,
-   "source": "https://colm.cc/Conferences/2026/Workshops",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "COLM",
@@ -35054,8 +35640,7 @@
   {
    "parent": "UAI",
    "year": 2026,
-   "source": "https://www.auai.org/uai2026/workshops",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "UAI",
@@ -35066,8 +35651,7 @@
   {
    "parent": "IJCAI",
    "year": 2026,
-   "source": "https://2026.ijcai.org/accepted-workshops/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "IJCAI",
@@ -35078,8 +35662,7 @@
   {
    "parent": "ICRA",
    "year": 2026,
-   "source": "https://2026.ieee-icra.org/program/workshops-and-tutorials/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "ICRA",
@@ -35090,8 +35673,7 @@
   {
    "parent": "IROS",
    "year": 2026,
-   "source": "https://2026.ieee-iros.org/program/workshops-tutorials/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "IROS",
@@ -35102,8 +35684,7 @@
   {
    "parent": "CoRL",
    "year": 2026,
-   "source": "https://www.corl.org/program/workshops",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "CoRL",
@@ -35114,8 +35695,7 @@
   {
    "parent": "ICASSP",
    "year": 2026,
-   "source": "https://2026.ieeeicassp.org/satellite-workshops/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "ICASSP",
@@ -35138,8 +35718,7 @@
   {
    "parent": "MICCAI",
    "year": 2026,
-   "source": "https://conferences.miccai.org/2026/en/workshops.asp",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "MICCAI",
@@ -35162,8 +35741,7 @@
   {
    "parent": "EMBC",
    "year": 2026,
-   "source": "https://embc.embs.org/2026/pre-conference-workshops/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "EMBC",
@@ -35174,8 +35752,7 @@
   {
    "parent": "BHI",
    "year": 2026,
-   "source": "https://bhi.embs.org/2026/program/workshops-1/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "BHI",
@@ -35186,8 +35763,7 @@
   {
    "parent": "COSYNE",
    "year": 2026,
-   "source": "https://www.cosyne.org/workshops-program",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "COSYNE",
@@ -35198,8 +35774,7 @@
   {
    "parent": "CCN",
    "year": 2026,
-   "source": "https://2026.ccneuro.org/satellite-events/",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "CCN",
@@ -35210,8 +35785,7 @@
   {
    "parent": "CNS*",
    "year": 2026,
-   "source": "https://cns2026.sched.com/overview/type/Workshop",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "CNS*",
@@ -35234,8 +35808,7 @@
   {
    "parent": "SfN",
    "year": 2026,
-   "source": "https://www.sfn.org/meetings/neuroscience-2026/sessions-and-events/satellite-events",
-   "status": "listed"
+   "status": "finished"
   },
   {
    "parent": "SfN",
