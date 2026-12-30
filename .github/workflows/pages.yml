@@ -14,6 +14,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    # A fork that collected data itself would commit, and stop matching this repository.
+    if: github.repository == 'OpenProjectArchive/PaperSeason-Web'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment:
@@ -61,3 +63,34 @@ jobs:
       - name: Deploy updated site
         id: deployment
         uses: actions/deploy-pages@v4
+  mirror:
+    # Moves the maintainer's fork to the same commits. It never merges or forces.
+    needs: publish
+    if: ${{ !cancelled() && github.repository == 'OpenProjectArchive/PaperSeason-Web' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fast-forward the fork
+        env:
+          FORK_DEPLOY_KEY: ${{ secrets.FORK_DEPLOY_KEY }}
+          FORK_URL: git@github.com:Myeongjuuu/PaperSeason-Web.git
+        run: |
+          if [ -z "$FORK_DEPLOY_KEY" ]; then
+            echo "::notice::FORK_DEPLOY_KEY is not set, so the fork was not updated."
+            exit 0
+          fi
+          umask 077
+          printf '%s\n' "$FORK_DEPLOY_KEY" | tr -d '\r' > "$RUNNER_TEMP/fork_key"
+          echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$RUNNER_TEMP/known_hosts"
+          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/fork_key -o IdentitiesOnly=yes -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts -o StrictHostKeyChecking=yes"
+          if ! git push "$FORK_URL" HEAD:main; then
+            echo "::error::The fork was not updated. Check the deploy key, and that the fork has no commits of its own."
+            exit 1
+          fi
