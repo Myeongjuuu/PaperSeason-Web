@@ -14,3 +14,9 @@ test('real conflicting dates use neutral source comparisons with safe links',()=
 test('month-only dates never acquire an invented day',()=>{
  assert.equal(time.format({month:'2027-02'},{lang:'ko'}),'2027년 2월 · 일자 미발표');assert.equal(time.format({month:'2027-02'}),'February 2027 · day to be announced');
 });
+test('finished dates are grouped by year and month, newest first, without losing any',()=>{
+ const days=['2026-11-02','2027-01-05','2026-12-25','2026-12-03'],years=ui.archive(days,d=>d);
+ assert.deepEqual(years.map(y=>[y.year,y.count]),[['2027',1],['2026',3]]);
+ assert.deepEqual(years[1].months,[{month:'2026-12',items:['2026-12-25','2026-12-03']},{month:'2026-11',items:['2026-11-02']}]);
+ assert.deepEqual(ui.archive([],d=>d),[]);
+});
