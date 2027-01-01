@@ -1,6 +1,20 @@
 {
- "checked_at": "2026-12-31T19:56:46+00:00",
+ "checked_at": "2027-01-01T07:05:32+00:00",
  "groups": [
+  {
+   "items": [],
+   "parent": "EMBC",
+   "year": 2028,
+   "parser": "h3",
+   "meeting": {
+    "date": "2028-07-24",
+    "end": "2028-07-28"
+   },
+   "source": "https://embc.embs.org/2028/",
+   "checked_at": "2027-01-01T07:05:32+00:00",
+   "status": "waiting",
+   "guidance": []
+  },
   {
    "items": [],
    "parent": "NeurIPS",
@@ -8,7 +22,7 @@
    "parser": "neurips",
    "meeting": {},
    "source": "https://neurips.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -22,7 +36,7 @@
     "end": "2027-04-30"
    },
    "source": "https://iclr.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -61,7 +75,7 @@
     "end": "2027-08-06"
    },
    "source": "https://icml.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -133,7 +147,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -187,7 +201,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -243,7 +257,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -305,7 +319,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -360,7 +374,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -415,7 +429,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -483,7 +497,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "review": "double",
       "items": [
@@ -529,7 +543,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -593,7 +607,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -654,7 +668,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -721,7 +735,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -789,7 +803,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -859,7 +873,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -918,7 +932,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -982,7 +996,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1052,7 +1066,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1112,7 +1126,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1173,7 +1187,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1213,7 +1227,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1282,7 +1296,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1361,7 +1375,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1430,7 +1444,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1484,7 +1498,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1554,7 +1568,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "review": "double",
       "items": [
@@ -1625,7 +1639,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1690,7 +1704,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1777,7 +1791,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1825,7 +1839,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1894,7 +1908,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -1957,7 +1971,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2018,7 +2032,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2076,7 +2090,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2131,7 +2145,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2162,7 +2176,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2226,7 +2240,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2280,7 +2294,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "template": "https://aaai.org/authorkit27/",
       "review": "single",
@@ -2336,7 +2350,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2403,7 +2417,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2472,7 +2486,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2529,7 +2543,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2589,7 +2603,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2667,7 +2681,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2728,7 +2742,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2794,7 +2808,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2849,7 +2863,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2889,7 +2903,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2945,7 +2959,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -2977,7 +2991,7 @@
     "end": "2027-02-23"
    },
    "source": "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -2993,7 +3007,7 @@
     "end": "2027-06-24"
    },
    "source": "https://cvpr.thecvf.com/Conferences/2027/Dates",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3016,7 +3030,7 @@
     "end": "2027-10-07"
    },
    "source": "https://iccv.thecvf.com/Conferences/2027/Dates",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": [
     {
@@ -3038,7 +3052,7 @@
      "field": "Speech",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3048,7 +3062,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3058,7 +3072,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3068,7 +3082,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3078,7 +3092,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3088,7 +3102,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3098,7 +3112,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3108,7 +3122,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3118,7 +3132,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3128,7 +3142,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3138,7 +3152,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3148,7 +3162,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3158,7 +3172,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3168,7 +3182,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3178,7 +3192,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3188,7 +3202,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3198,7 +3212,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3208,7 +3222,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3218,7 +3232,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3228,7 +3242,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3238,7 +3252,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3248,7 +3262,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3258,7 +3272,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3268,7 +3282,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -3278,7 +3292,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     }
    ],
@@ -3290,7 +3304,7 @@
     "end": "2027-08-22"
    },
    "source": "https://2027.aclweb.org/program/workshops/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -3310,7 +3324,7 @@
    "year": 2027,
    "parser": "eacl",
    "source": "https://2027.eacl.org/program/workshops/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "items": [
     {
      "id": "13807005e01c281b",
@@ -3360,7 +3374,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3429,7 +3443,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3485,7 +3499,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "links": [
        {
@@ -3531,7 +3545,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3611,7 +3625,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "64f05891a418df6e",
@@ -3637,7 +3651,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3696,7 +3710,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3729,7 +3743,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "unreadable"
     },
     {
@@ -3764,7 +3778,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3811,7 +3825,7 @@
       }
      ],
      "site_status": "unclear",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3893,7 +3907,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -3965,7 +3979,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -4041,7 +4055,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -4123,7 +4137,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -4171,7 +4185,7 @@
     "end": "2027-06-05"
    },
    "source": "https://2027.naacl.org/program/workshops/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4184,7 +4198,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4194,7 +4208,7 @@
      "field": "Science",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4213,7 +4227,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4223,7 +4237,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -4249,7 +4263,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4259,7 +4273,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4269,7 +4283,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4304,7 +4318,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "fd7d6e9587c1a417",
@@ -4338,7 +4352,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "e0ea125b9d049146",
@@ -4347,7 +4361,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4382,7 +4396,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "f4bc0b1e4be0305d",
@@ -4407,24 +4421,24 @@
        "original": "2026-09-06 · 시각 미공개"
       },
       {
-       "stage": "notification",
-       "label": "Notification",
-       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
-       "evidence": "Notification: September 27, 2026",
-       "on": "2026-09-27",
-       "original": "2026-09-27 · 시각 미공개"
-      },
-      {
        "stage": "camera",
        "label": "Camera-ready deadline",
        "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
        "evidence": "Camera-ready deadline | September 27, 2026",
        "at": "2026-09-27T23:59:00-12:00",
        "original": "2026-09-27 23:59 AoE"
+      },
+      {
+       "stage": "notification",
+       "label": "Notification",
+       "source": "https://winlp-workshop.github.io/events/winlp-2026/call-for-papers/",
+       "evidence": "Notification: September 27, 2026",
+       "on": "2026-09-27",
+       "original": "2026-09-27 · 시각 미공개"
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "824574a9fa485756",
@@ -4450,7 +4464,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4485,7 +4499,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "b7cdc26e10dd622e",
@@ -4503,7 +4517,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4513,7 +4527,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "unreadable"
     },
     {
@@ -4523,7 +4537,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4533,7 +4547,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4543,7 +4557,7 @@
      "field": "Speech",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "links": [
        {
@@ -4564,7 +4578,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4574,7 +4588,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4609,7 +4623,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "1c3837aad391112b",
@@ -4618,7 +4632,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -4670,7 +4684,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "32f18c623e63e58e",
@@ -4679,7 +4693,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4689,7 +4703,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "unreadable"
     },
     {
@@ -4732,7 +4746,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -4765,7 +4779,7 @@
      "field": "NLP",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     }
    ],
@@ -4774,7 +4788,7 @@
    "parser": "eacl",
    "meeting": {},
    "source": "https://2027.emnlp.org/program/workshops/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -4787,7 +4801,7 @@
    "parser": "cvpr",
    "meeting": {},
    "source": "https://colm.cc/Conferences/2027/Dates",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4801,7 +4815,7 @@
     "end": "2027-05-06"
    },
    "source": "https://virtual.aistats.org/Conferences/2027/Dates",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4812,7 +4826,7 @@
    "parser": "h2",
    "meeting": {},
    "source": "https://www.auai.org/uai2027/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4826,7 +4840,7 @@
     "end": "2027-08-13"
    },
    "source": "https://2027.ijcai.org/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4840,7 +4854,7 @@
     "end": "2027-05-28"
    },
    "source": "https://2027.ieee-icra.org/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4854,7 +4868,7 @@
     "end": "2027-10-01"
    },
    "source": "https://2027.ieee-iros.org/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4865,7 +4879,7 @@
    "parser": "links",
    "meeting": {},
    "source": "https://www.corl.org/program/workshops",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -4887,7 +4901,7 @@
       }
      ],
      "site_status": "partial",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -4915,7 +4929,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "3deca66d72c07afa",
@@ -4942,7 +4956,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "a1c413e38164566b",
@@ -4985,7 +4999,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "131b76bde77139a3",
@@ -5020,7 +5034,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "review": "single",
       "source": "https://erc-lm-workshop.github.io/"
@@ -5075,7 +5089,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "8c2c57d3b7fc5ce8",
@@ -5110,7 +5124,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "e11240969af90dc3",
@@ -5137,7 +5151,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "77e336f28902f87f",
@@ -5188,7 +5202,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "f34de50d301fa1f0",
@@ -5215,7 +5229,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "fade9c3d73846a3c",
@@ -5258,7 +5272,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     }
    ],
    "parent": "ICASSP",
@@ -5269,7 +5283,7 @@
     "end": "2027-05-21"
    },
    "source": "https://2027.ieeeicassp.org/satellite-workshops/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -5285,7 +5299,7 @@
     "end": "2027-09-02"
    },
    "source": "https://interspeech2027.org/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5299,7 +5313,7 @@
     "end": "2027-10-01"
    },
    "source": "https://conferences.miccai.org/2027/en/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5321,7 +5335,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "6abb63a9a05b2ea4",
@@ -5330,7 +5344,7 @@
      "field": "BiomedicalImaging",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -5340,7 +5354,7 @@
      "field": "BiomedicalImaging",
      "dates": [],
      "site_status": "not_found",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "not_stated"
     },
     {
@@ -5375,7 +5389,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -5428,7 +5442,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31"
+     "site_checked": "2027-01-01"
     },
     {
      "id": "552b2fe1732503c6",
@@ -5437,7 +5451,7 @@
      "field": "ComputationalNeuroscience",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -5447,7 +5461,7 @@
      "field": "ComputationalNeuroscience",
      "dates": [],
      "site_status": "no_site",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "missing": "no_site"
     },
     {
@@ -5490,7 +5504,7 @@
       }
      ],
      "site_status": "published",
-     "site_checked": "2026-12-31",
+     "site_checked": "2027-01-01",
      "submission": {
       "items": [
        {
@@ -5512,7 +5526,7 @@
     "end": "2027-05-28"
    },
    "source": "https://biomedicalimaging.org/2027/workshops/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "synced",
    "added": 0,
    "removed": 0,
@@ -5528,7 +5542,7 @@
     "end": "2027-07-15"
    },
    "source": "https://embc.embs.org/2027/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5542,7 +5556,7 @@
     "end": "2027-03-16"
    },
    "source": "https://www.cosyne.org/workshops-program",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5556,7 +5570,7 @@
     "end": "2027-07-29"
    },
    "source": "https://2027.ccneuro.org/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5570,7 +5584,7 @@
     "end": "2027-07-14"
    },
    "source": "https://cns2027.sched.com/overview/type/Workshop",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5584,7 +5598,7 @@
     "end": "2027-06-30"
    },
    "source": "https://humanbrainmapping.org/ohbm-2027/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5598,7 +5612,7 @@
     "end": "2027-10-27"
    },
    "source": "https://www.sfn.org/meetings/neuroscience-2027",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5612,7 +5626,7 @@
     "end": "2027-06-10"
    },
    "source": "https://bcisociety.org/bci-meeting/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -5626,7 +5640,7 @@
     "end": "2027-02-24"
    },
    "source": "https://brain.korea.ac.kr/bci2027/",
-   "checked_at": "2026-12-31T19:56:46+00:00",
+   "checked_at": "2027-01-01T07:05:32+00:00",
    "status": "waiting",
    "guidance": []
   },
@@ -35491,30 +35505,27 @@
  "discovery": [
   {
    "parent": "NeurIPS",
-   "year": 2026,
-   "status": "finished"
+   "year": 2027,
+   "status": "waiting",
+   "message": "Accepted-workshop announcement not published yet"
   },
   {
    "parent": "NeurIPS",
+   "year": 2028,
+   "status": "waiting",
+   "message": "Accepted-workshop announcement not published yet"
+  },
+  {
+   "parent": "ICLR",
    "year": 2027,
    "status": "waiting",
    "message": "Accepted-workshop announcement not published yet"
   },
   {
    "parent": "ICLR",
-   "year": 2026,
-   "status": "finished"
-  },
-  {
-   "parent": "ICLR",
-   "year": 2027,
+   "year": 2028,
    "status": "waiting",
    "message": "Accepted-workshop announcement not published yet"
-  },
-  {
-   "parent": "ICML",
-   "year": 2026,
-   "status": "finished"
   },
   {
    "parent": "ICML",
@@ -35523,10 +35534,10 @@
    "message": "Accepted-workshop announcement not published yet"
   },
   {
-   "parent": "AAAI",
-   "year": 2026,
+   "parent": "ICML",
+   "year": 2028,
    "status": "waiting",
-   "message": "Page does not name this edition"
+   "message": "Accepted-workshop announcement not published yet"
   },
   {
    "parent": "AAAI",
@@ -35535,32 +35546,34 @@
    "status": "listed"
   },
   {
-   "parent": "CVPR",
-   "year": 2026,
-   "status": "finished"
+   "parent": "AAAI",
+   "year": 2028,
+   "status": "waiting",
+   "message": "Page does not name this edition"
   },
   {
    "parent": "CVPR",
+   "year": 2027,
+   "status": "waiting",
+   "message": "HTTP Error 404: Not Found"
+  },
+  {
+   "parent": "CVPR",
+   "year": 2028,
+   "status": "waiting",
+   "message": "HTTP Error 404: Not Found"
+  },
+  {
+   "parent": "ICCV",
    "year": 2027,
    "status": "waiting",
    "message": "HTTP Error 404: Not Found"
   },
   {
    "parent": "ICCV",
-   "year": 2026,
+   "year": 2028,
    "status": "waiting",
    "message": "HTTP Error 404: Not Found"
-  },
-  {
-   "parent": "ICCV",
-   "year": 2027,
-   "status": "waiting",
-   "message": "HTTP Error 404: Not Found"
-  },
-  {
-   "parent": "ECCV",
-   "year": 2026,
-   "status": "finished"
   },
   {
    "parent": "ECCV",
@@ -35569,9 +35582,10 @@
    "message": "HTTP Error 404: Not Found"
   },
   {
-   "parent": "ACL",
-   "year": 2026,
-   "status": "finished"
+   "parent": "ECCV",
+   "year": 2028,
+   "status": "waiting",
+   "message": "HTTP Error 404: Not Found"
   },
   {
    "parent": "ACL",
@@ -35580,10 +35594,10 @@
    "status": "listed"
   },
   {
-   "parent": "EACL",
-   "year": 2026,
+   "parent": "ACL",
+   "year": 2028,
    "status": "waiting",
-   "message": "Page does not name this edition"
+   "message": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "parent": "EACL",
@@ -35592,8 +35606,8 @@
    "status": "listed"
   },
   {
-   "parent": "NAACL",
-   "year": 2026,
+   "parent": "EACL",
+   "year": 2028,
    "status": "waiting",
    "message": "<urlopen error [Errno -2] Name or service not known>"
   },
@@ -35604,9 +35618,10 @@
    "message": "Official list has no workshops yet"
   },
   {
-   "parent": "EMNLP",
-   "year": 2026,
-   "status": "finished"
+   "parent": "NAACL",
+   "year": 2028,
+   "status": "waiting",
+   "message": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "parent": "EMNLP",
@@ -35615,32 +35630,34 @@
    "status": "listed"
   },
   {
-   "parent": "COLM",
-   "year": 2026,
-   "status": "finished"
+   "parent": "EMNLP",
+   "year": 2028,
+   "status": "waiting",
+   "message": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "parent": "COLM",
+   "year": 2027,
+   "status": "waiting",
+   "message": "HTTP Error 404: Not Found"
+  },
+  {
+   "parent": "COLM",
+   "year": 2028,
+   "status": "waiting",
+   "message": "HTTP Error 404: Not Found"
+  },
+  {
+   "parent": "AISTATS",
    "year": 2027,
    "status": "waiting",
    "message": "HTTP Error 404: Not Found"
   },
   {
    "parent": "AISTATS",
-   "year": 2026,
+   "year": 2028,
    "status": "waiting",
    "message": "HTTP Error 404: Not Found"
-  },
-  {
-   "parent": "AISTATS",
-   "year": 2027,
-   "status": "waiting",
-   "message": "HTTP Error 404: Not Found"
-  },
-  {
-   "parent": "UAI",
-   "year": 2026,
-   "status": "finished"
   },
   {
    "parent": "UAI",
@@ -35649,9 +35666,10 @@
    "message": "HTTP Error 404: Not Found"
   },
   {
-   "parent": "IJCAI",
-   "year": 2026,
-   "status": "finished"
+   "parent": "UAI",
+   "year": 2028,
+   "status": "waiting",
+   "message": "HTTP Error 404: Not Found"
   },
   {
    "parent": "IJCAI",
@@ -35660,9 +35678,10 @@
    "message": "HTTP Error 404: Not Found"
   },
   {
-   "parent": "ICRA",
-   "year": 2026,
-   "status": "finished"
+   "parent": "IJCAI",
+   "year": 2028,
+   "status": "waiting",
+   "message": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "parent": "ICRA",
@@ -35671,9 +35690,10 @@
    "message": "Page does not name this edition"
   },
   {
-   "parent": "IROS",
-   "year": 2026,
-   "status": "finished"
+   "parent": "ICRA",
+   "year": 2028,
+   "status": "waiting",
+   "message": "<urlopen error [SSL] record layer failure (_ssl.c:1011)>"
   },
   {
    "parent": "IROS",
@@ -35682,9 +35702,10 @@
    "message": "HTTP Error 404: Not Found"
   },
   {
-   "parent": "CoRL",
-   "year": 2026,
-   "status": "finished"
+   "parent": "IROS",
+   "year": 2028,
+   "status": "waiting",
+   "message": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
   },
   {
    "parent": "CoRL",
@@ -35693,9 +35714,10 @@
    "message": "Page does not name this edition"
   },
   {
-   "parent": "ICASSP",
-   "year": 2026,
-   "status": "finished"
+   "parent": "CoRL",
+   "year": 2028,
+   "status": "waiting",
+   "message": "Page does not name this edition"
   },
   {
    "parent": "ICASSP",
@@ -35704,8 +35726,8 @@
    "status": "listed"
   },
   {
-   "parent": "INTERSPEECH",
-   "year": 2026,
+   "parent": "ICASSP",
+   "year": 2028,
    "status": "waiting",
    "message": "HTTP Error 404: Not Found"
   },
@@ -35716,9 +35738,10 @@
    "message": "Official list has no workshops yet"
   },
   {
-   "parent": "MICCAI",
-   "year": 2026,
-   "status": "finished"
+   "parent": "INTERSPEECH",
+   "year": 2028,
+   "status": "waiting",
+   "message": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
   },
   {
    "parent": "MICCAI",
@@ -35727,10 +35750,10 @@
    "message": "HTTP Error 404: Not Found"
   },
   {
-   "parent": "ISBI",
-   "year": 2026,
+   "parent": "MICCAI",
+   "year": 2028,
    "status": "waiting",
-   "message": "Official list has no workshops yet"
+   "message": "HTTP Error 404: Not Found"
   },
   {
    "parent": "ISBI",
@@ -35739,9 +35762,10 @@
    "status": "listed"
   },
   {
-   "parent": "EMBC",
-   "year": 2026,
-   "status": "finished"
+   "parent": "ISBI",
+   "year": 2028,
+   "status": "waiting",
+   "message": "Page does not name this edition"
   },
   {
    "parent": "EMBC",
@@ -35750,9 +35774,10 @@
    "message": "HTTP Error 404: Not Found"
   },
   {
-   "parent": "BHI",
-   "year": 2026,
-   "status": "finished"
+   "parent": "EMBC",
+   "year": 2028,
+   "status": "waiting",
+   "message": "Official list has no workshops yet"
   },
   {
    "parent": "BHI",
@@ -35761,9 +35786,10 @@
    "message": "Page does not name this edition"
   },
   {
-   "parent": "COSYNE",
-   "year": 2026,
-   "status": "finished"
+   "parent": "BHI",
+   "year": 2028,
+   "status": "waiting",
+   "message": "Page does not name this edition"
   },
   {
    "parent": "COSYNE",
@@ -35772,9 +35798,10 @@
    "message": "Page does not name this edition"
   },
   {
-   "parent": "CCN",
-   "year": 2026,
-   "status": "finished"
+   "parent": "COSYNE",
+   "year": 2028,
+   "status": "waiting",
+   "message": "Page does not name this edition"
   },
   {
    "parent": "CCN",
@@ -35783,9 +35810,10 @@
    "message": "Official list has no workshops yet"
   },
   {
-   "parent": "CNS*",
-   "year": 2026,
-   "status": "finished"
+   "parent": "CCN",
+   "year": 2028,
+   "status": "waiting",
+   "message": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "parent": "CNS*",
@@ -35794,10 +35822,10 @@
    "message": "HTTP Error 404: Not Found"
   },
   {
-   "parent": "OHBM",
-   "year": 2026,
+   "parent": "CNS*",
+   "year": 2028,
    "status": "waiting",
-   "message": "No workshop list linked from the official site yet"
+   "message": "HTTP Error 404: Not Found"
   },
   {
    "parent": "OHBM",
@@ -35806,31 +35834,32 @@
    "message": "No workshop list linked from the official site yet"
   },
   {
-   "parent": "SfN",
-   "year": 2026,
-   "status": "finished"
+   "parent": "OHBM",
+   "year": 2028,
+   "status": "waiting",
+   "message": "No workshop list linked from the official site yet"
   },
   {
    "parent": "SfN",
+   "year": 2027,
+   "status": "waiting",
+   "message": "No workshop list linked from the official site yet"
+  },
+  {
+   "parent": "SfN",
+   "year": 2028,
+   "status": "waiting",
+   "message": "No workshop list linked from the official site yet"
+  },
+  {
+   "parent": "BCI Meeting",
    "year": 2027,
    "status": "waiting",
    "message": "No workshop list linked from the official site yet"
   },
   {
    "parent": "BCI Meeting",
-   "year": 2026,
-   "status": "waiting",
-   "message": "No workshop list linked from the official site yet"
-  },
-  {
-   "parent": "BCI Meeting",
-   "year": 2027,
-   "status": "waiting",
-   "message": "No workshop list linked from the official site yet"
-  },
-  {
-   "parent": "Winter BCI",
-   "year": 2026,
+   "year": 2028,
    "status": "waiting",
    "message": "No workshop list linked from the official site yet"
   },
@@ -35839,6 +35868,12 @@
    "year": 2027,
    "status": "waiting",
    "message": "No workshop list linked from the official site yet"
+  },
+  {
+   "parent": "Winter BCI",
+   "year": 2028,
+   "status": "waiting",
+   "message": "HTTP Error 404: Not Found"
   }
  ]
 }

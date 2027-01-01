@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T19:55:56+00:00",
+  "checked_at": "2027-01-01T07:04:42+00:00",
   "editions": [
     {
       "name": "NeurIPS",
@@ -54,6 +54,13 @@
       "name": "ECCV",
       "year": 2027,
       "source": "https://eccv.ecva.net/Conferences/2027/Dates",
+      "status": "unconfirmed",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "ECCV",
+      "year": 2028,
+      "source": "https://eccv.ecva.net/Conferences/2028/Dates",
       "status": "unconfirmed",
       "message": "HTTP Error 404: Not Found"
     },
@@ -184,6 +191,13 @@
       "message": "HTTP Error 404: Not Found"
     },
     {
+      "name": "EMBC",
+      "year": 2029,
+      "source": "https://embc.embs.org/2029/important-dates/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
       "name": "ISBI",
       "year": 2028,
       "source": "https://biomedicalimaging.org/2028/",
@@ -194,6 +208,13 @@
       "name": "BHI",
       "year": 2027,
       "source": "https://bhi.embs.org/2027/",
+      "status": "unconfirmed",
+      "message": "Official page does not identify this edition"
+    },
+    {
+      "name": "BHI",
+      "year": 2028,
+      "source": "https://bhi.embs.org/2028/",
       "status": "unconfirmed",
       "message": "Official page does not identify this edition"
     },
